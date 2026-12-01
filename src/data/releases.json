@@ -43,7 +43,7 @@
         "name": "mITyGuitar_0.0.1_x64_en-US.msi",
         "url": "https://github.com/janvanwassenhove/mITyGuitar/releases/download/v0.0.1/mITyGuitar_0.0.1_x64_en-US.msi",
         "size": 184893440,
-        "downloads": 50,
+        "downloads": 51,
         "platform": "Windows"
       },
       {
@@ -112,7 +112,7 @@
         "name": "pibeat_0.3.1_universal.dmg",
         "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_universal.dmg",
         "size": 11551883,
-        "downloads": 8,
+        "downloads": 9,
         "platform": "macOS"
       },
       {
