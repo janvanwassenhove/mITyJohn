@@ -198,7 +198,14 @@
         "name": "AURA-2.0.217-mac-arm64.dmg",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-arm64.dmg",
         "size": 98901338,
-        "downloads": 6,
+        "downloads": 10,
+        "platform": "macOS"
+      },
+      {
+        "name": "AURA-2.0.217-mac-x64.dmg",
+        "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-x64.dmg",
+        "size": 105759062,
+        "downloads": 5,
         "platform": "macOS"
       },
       {
@@ -214,13 +221,6 @@
         "size": 83172027,
         "downloads": 1,
         "platform": "Windows"
-      },
-      {
-        "name": "AURA-2.0.217-mac-x64.dmg",
-        "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-x64.dmg",
-        "size": 105759062,
-        "downloads": 1,
-        "platform": "macOS"
       },
       {
         "name": "AURA-2.0.217-linux-amd64.deb",
