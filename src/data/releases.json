@@ -50,7 +50,7 @@
         "name": "mITyGuitar_0.0.1_x64-setup.exe",
         "url": "https://github.com/janvanwassenhove/mITyGuitar/releases/download/v0.0.1/mITyGuitar_0.0.1_x64-setup.exe",
         "size": 113233473,
-        "downloads": 43,
+        "downloads": 44,
         "platform": "Windows"
       }
     ]
@@ -179,7 +179,7 @@
         "name": "scrum-language-2.0.0-sdk.zip",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.0.0/scrum-language-2.0.0-sdk.zip",
         "size": 1082091,
-        "downloads": 46
+        "downloads": 48
       },
       {
         "name": "scrum-language-2.0.0-sdk.tar.gz",
