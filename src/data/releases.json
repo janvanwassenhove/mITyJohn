@@ -64,7 +64,7 @@
         "name": "mITyStudio-Setup-1.1.22.exe",
         "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.1.22/mITyStudio-Setup-1.1.22.exe",
         "size": 153068603,
-        "downloads": 17,
+        "downloads": 19,
         "platform": "Windows"
       }
     ]
@@ -119,7 +119,7 @@
         "name": "pibeat_0.3.1_x64-setup.exe",
         "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_x64-setup.exe",
         "size": 4402036,
-        "downloads": 3,
+        "downloads": 4,
         "platform": "Windows"
       },
       {
@@ -153,7 +153,7 @@
         "name": "GhostsInTheMachine-1.0.6-win-x64.exe",
         "url": "https://github.com/janvanwassenhove/ghostsinthemachine/releases/download/v1.0.6/GhostsInTheMachine-1.0.6-win-x64.exe",
         "size": 114126056,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Windows"
       },
       {
@@ -179,7 +179,7 @@
         "name": "scrum-language-2.0.0-sdk.zip",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.0.0/scrum-language-2.0.0-sdk.zip",
         "size": 1082091,
-        "downloads": 48
+        "downloads": 50
       },
       {
         "name": "scrum-language-2.0.0-sdk.tar.gz",
