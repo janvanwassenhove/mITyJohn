@@ -15,14 +15,14 @@
         "name": "LoveFlix-1.0.0.dmg",
         "url": "https://github.com/janvanwassenhove/LoveFlix/releases/download/v1.0.0/LoveFlix-1.0.0.dmg",
         "size": 101216735,
-        "downloads": 58,
+        "downloads": 60,
         "platform": "macOS"
       },
       {
         "name": "LoveFlix-1.0.0-arm64.dmg",
         "url": "https://github.com/janvanwassenhove/LoveFlix/releases/download/v1.0.0/LoveFlix-1.0.0-arm64.dmg",
         "size": 96163331,
-        "downloads": 51,
+        "downloads": 54,
         "platform": "macOS"
       },
       {
@@ -43,7 +43,7 @@
         "name": "mITyGuitar_0.0.1_x64_en-US.msi",
         "url": "https://github.com/janvanwassenhove/mITyGuitar/releases/download/v0.0.1/mITyGuitar_0.0.1_x64_en-US.msi",
         "size": 184893440,
-        "downloads": 52,
+        "downloads": 56,
         "platform": "Windows"
       },
       {
@@ -84,36 +84,36 @@
         "name": "pibeat-0.3.1-1.x86_64.rpm",
         "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat-0.3.1-1.x86_64.rpm",
         "size": 7104674,
-        "downloads": 15,
+        "downloads": 18,
         "platform": "Linux"
       },
       {
         "name": "pibeat_0.3.1_amd64.AppImage",
         "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_amd64.AppImage",
         "size": 84371960,
-        "downloads": 15,
+        "downloads": 18,
         "platform": "Linux"
       },
       {
         "name": "pibeat_0.3.1_amd64.deb",
         "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_amd64.deb",
         "size": 7104614,
-        "downloads": 14,
+        "downloads": 17,
         "platform": "Linux"
-      },
-      {
-        "name": "pibeat_0.3.1_universal.dmg",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_universal.dmg",
-        "size": 11551883,
-        "downloads": 12,
-        "platform": "macOS"
       },
       {
         "name": "pibeat_0.3.1_x64_en-US.msi",
         "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_x64_en-US.msi",
         "size": 5890048,
-        "downloads": 11,
+        "downloads": 15,
         "platform": "Windows"
+      },
+      {
+        "name": "pibeat_0.3.1_universal.dmg",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_universal.dmg",
+        "size": 11551883,
+        "downloads": 15,
+        "platform": "macOS"
       },
       {
         "name": "pibeat_0.3.1_x64-setup.exe",
@@ -139,14 +139,14 @@
         "name": "GhostsInTheMachine-1.0.6-mac-arm64.dmg",
         "url": "https://github.com/janvanwassenhove/ghostsinthemachine/releases/download/v1.0.6/GhostsInTheMachine-1.0.6-mac-arm64.dmg",
         "size": 134457962,
-        "downloads": 8,
+        "downloads": 9,
         "platform": "macOS"
       },
       {
         "name": "GhostsInTheMachine-1.0.6-mac-x64.dmg",
         "url": "https://github.com/janvanwassenhove/ghostsinthemachine/releases/download/v1.0.6/GhostsInTheMachine-1.0.6-mac-x64.dmg",
         "size": 136227729,
-        "downloads": 7,
+        "downloads": 9,
         "platform": "macOS"
       },
       {
@@ -198,35 +198,35 @@
         "name": "AURA-2.0.217-mac-arm64.dmg",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-arm64.dmg",
         "size": 98901338,
-        "downloads": 12,
+        "downloads": 15,
         "platform": "macOS"
       },
       {
         "name": "AURA-2.0.217-mac-x64.dmg",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-x64.dmg",
         "size": 105759062,
-        "downloads": 7,
+        "downloads": 10,
         "platform": "macOS"
       },
       {
         "name": "AURA-2.0.217-linux-x86_64.AppImage",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-linux-x86_64.AppImage",
         "size": 109491493,
-        "downloads": 4,
+        "downloads": 6,
         "platform": "Linux"
       },
       {
         "name": "AURA-2.0.217-windows.msi",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-windows.msi",
         "size": 93561083,
-        "downloads": 3,
+        "downloads": 5,
         "platform": "Windows"
       },
       {
         "name": "AURA-2.0.217-linux-amd64.deb",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-linux-amd64.deb",
         "size": 76081022,
-        "downloads": 2,
+        "downloads": 3,
         "platform": "Linux"
       },
       {
