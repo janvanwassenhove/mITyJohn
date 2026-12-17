@@ -15,21 +15,21 @@
         "name": "LoveFlix-1.0.0.dmg",
         "url": "https://github.com/janvanwassenhove/LoveFlix/releases/download/v1.0.0/LoveFlix-1.0.0.dmg",
         "size": 101216735,
-        "downloads": 60,
+        "downloads": 61,
         "platform": "macOS"
       },
       {
         "name": "LoveFlix-1.0.0-arm64.dmg",
         "url": "https://github.com/janvanwassenhove/LoveFlix/releases/download/v1.0.0/LoveFlix-1.0.0-arm64.dmg",
         "size": 96163331,
-        "downloads": 54,
+        "downloads": 55,
         "platform": "macOS"
       },
       {
         "name": "LoveFlix.Setup.1.0.0.exe",
         "url": "https://github.com/janvanwassenhove/LoveFlix/releases/download/v1.0.0/LoveFlix.Setup.1.0.0.exe",
         "size": 77399924,
-        "downloads": 41,
+        "downloads": 42,
         "platform": "Windows"
       }
     ]
@@ -64,7 +64,7 @@
         "name": "mITyStudio-Setup-1.1.22.exe",
         "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.1.22/mITyStudio-Setup-1.1.22.exe",
         "size": 153068603,
-        "downloads": 49,
+        "downloads": 50,
         "platform": "Windows"
       }
     ]
