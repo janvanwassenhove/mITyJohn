@@ -177,22 +177,53 @@
     ]
   },
   "scrum": {
-    "tag": "v2.0.0",
-    "date": "2025-12-28T22:38:26Z",
-    "changelog": "# SCRUM v2.0.0\r\n\r\n\r\n## 🧠 New Language Feature: `#INTENT`\r\n\r\nSCRUM introduces **`#INTENT`**, enabling developers to express logic in natural language that is transformed into executable SCRUM code **at compile time**.\r\n\r\n### Key characteristics\r\n\r\n- Natural language → SCRUM code\r\n- Executed at **compile time**\r\n- Powered by LLMs with **automatic provider fallback**\r\n- Generated code is validated and re-parsed\r\n- **No runtime AI dependency**\r\n\r\n### Example\r\n\r\n```scrum\r\nEPIC \"StatisticsApp\"\r\n    USER STORY \"ComputeStats\"\r\n        #INTENT\r\n        I want to create a list of 5 numbers,\r\n        calculate their sum and average,\r\n        and display the results in a readable format.\r\n        #END INTENT\r\n    END OF USER STORY\r\nEND OF EPIC\r\n\r\nStatisticsApp IS NEW StatisticsApp\r\nStatisticsApp::ComputeStats USING []\r\n```\r\nDuring compilation, the #INTENT block is processed by the configured LLM provider.\r\nSCRUM generates valid SCRUM code, validates it, and executes it like any handwritten implementation.\r\n\r\nSame determinism.\r\nLess boilerplate.\r\nZero AI magic at runtime.\r\n\r\n---\r\n\r\n\r\n## ☕ Platform Upgrade\r\n\r\n- **Upgraded to **Java 25** (LTS)**  \r\n  SCRUM now runs on the latest long-term support JVM, bringing improved performance, stability, and long-term maintainability.\r\n\r\n<img width=\"1024\" height=\"1024\" alt=\"scrummy_duke\" src=\"https://github.com/user-attachments/assets/a1286183-b5eb-446a-9b1c-f8cd86a54120\" />\r\n\r\n---\r\n\r\n## 📦 Fully Standalone SDK\r\n\r\nSCRUM is now distributed as a **complete, installable SDK**, allowing it to be used independently without manual JAR execution.\r\n\r\n### What’s included\r\n\r\n- Cross-platform installers (Windows, Linux, macOS)\r\n- Global `scrum` CLI available on the PATH\r\n- No manual Java command invocation required\r\n- Bundled:\r\n  - Examples\r\n  - Documentation\r\n  - CLI tooling\r\n\r\nSCRUM can now be installed, executed, and integrated like a first-class programming language.\r\n\r\n---\r\n\r\n## 🧰 Developer Experience Improvements\r\n\r\n- Enhanced CLI support:\r\n  - ",
-    "installers": [],
+    "tag": "v2.1.0",
+    "date": "2026-12-23T17:02:55Z",
+    "changelog": "## Install\n\nNo Java or administrator rights needed. It also upgrades an existing installation.\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nRather by hand? Download the file for your computer below, extract it, and run `installers/install.bat` or\n`installers/install.sh`. The `portable` files have no Java inside and need Java 25 or newer.\n\n\n## What's Changed\n* SCRUM 2.1.0: any AI provider, easy installer, roadmap by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/4\n\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.0.0...v2.1.0",
+    "installers": [
+      "install.ps1",
+      "install.sh"
+    ],
     "assets": [
       {
-        "name": "scrum-language-2.0.0-sdk.zip",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.0.0/scrum-language-2.0.0-sdk.zip",
-        "size": 1082091,
-        "downloads": 50
+        "name": "scrum-windows-x64.zip",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.0/scrum-windows-x64.zip",
+        "size": 21037020,
+        "downloads": 0,
+        "platform": "Windows"
       },
       {
-        "name": "scrum-language-2.0.0-sdk.tar.gz",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.0.0/scrum-language-2.0.0-sdk.tar.gz",
-        "size": 1069463,
-        "downloads": 42
+        "name": "scrum-macos-arm64.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.0/scrum-macos-arm64.tar.gz",
+        "size": 19347522,
+        "downloads": 0,
+        "platform": "macOS"
+      },
+      {
+        "name": "scrum-linux-arm64.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.0/scrum-linux-arm64.tar.gz",
+        "size": 23317242,
+        "downloads": 0,
+        "platform": "Linux"
+      },
+      {
+        "name": "scrum-linux-x64.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.0/scrum-linux-x64.tar.gz",
+        "size": 24210114,
+        "downloads": 0,
+        "platform": "Linux"
+      },
+      {
+        "name": "scrum-portable.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.0/scrum-portable.tar.gz",
+        "size": 1155477,
+        "downloads": 0
+      },
+      {
+        "name": "scrum-portable.zip",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.0/scrum-portable.zip",
+        "size": 1164485,
+        "downloads": 0
       }
     ]
   },

@@ -30,7 +30,9 @@ As originally being a Java Developer and because Java is widely available I used
 The full implementation and documentation can be found on [Github](https://github.com/janvanwassenhove/scrum).  
 SCRUM is experimental by design and evolves as a playground for new ideas in programming.
 
-The latest version is at the top of this page. Every release with its notes is on [Github](https://github.com/janvanwassenhove/scrum/releases).
+The latest version is at the top of this page. What comes next is on the [roadmap](https://github.com/janvanwassenhove/scrum/blob/master/ROADMAP.md), and every release with its notes is on [Github](https://github.com/janvanwassenhove/scrum/releases).
+
+Intents are not tied to one AI vendor: use a model on your own computer, a cloud provider or a coding agent. `scrum --refine` shows the generated code before you run it.
 
 Older versions:
 
@@ -42,6 +44,7 @@ Older versions:
 
   
 Version history  
+v2.1.0 (Java 25 LTS compatible - any AI provider, installer without Java)  
 v2.0.0 (Java 25 LTS compatible - intent-aware compilation, CLI support)  
 v1.3.0 (Java 21 LTS compatible - introducing API's)  
 v1.2.0 (Java 21 LTS compatible)  
