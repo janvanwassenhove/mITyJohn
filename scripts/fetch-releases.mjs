@@ -20,6 +20,10 @@ const PLATFORM = [
   [/\.dmg$/i, 'macOS'],
   [/\.(AppImage|deb|rpm)$/i, 'Linux'],
   [/\.apk$/i, 'Android'],
+  // archives that name their platform, such as scrum-windows-x64.zip
+  [/-windows-[^/]*\.zip$/i, 'Windows'],
+  [/-macos-[^/]*\.(zip|tar\.gz)$/i, 'macOS'],
+  [/-linux-[^/]*\.(zip|tar\.gz)$/i, 'Linux'],
 ];
 const platformOf = (name) => PLATFORM.find(([re]) => re.test(name))?.[1];
 
@@ -49,6 +53,10 @@ for (const repo of repos) {
       tag: r.tag_name,
       date: r.published_at,
       changelog: (r.body || '').slice(0, 2000),
+      // install.ps1 / install.sh on a release: the app page shows the one-line command
+      installers: (r.assets || [])
+        .filter((a) => /^install\.(ps1|sh)$/.test(a.name))
+        .map((a) => a.name),
       assets: (r.assets || [])
         // real user downloads only — drop electron-updater metadata and blockmaps,
         // the screenshots some releases attach for their notes, and a web game's
@@ -56,6 +64,7 @@ for (const repo of repos) {
         // put a Get button on a card that has nothing to install.
         .filter((a) => !/\.(yml|yaml|blockmap|sig|txt|png|jpe?g|webp|gif)$/i.test(a.name))
         .filter((a) => !/-web\.zip$/i.test(a.name))
+        .filter((a) => !/^install\.(ps1|sh)$/.test(a.name))
         .map((a) => ({
           name: a.name,
           url: a.browser_download_url,

@@ -30,9 +30,9 @@ As originally being a Java Developer and because Java is widely available I used
 The full implementation and documentation can be found on [Github](https://github.com/janvanwassenhove/scrum).  
 SCRUM is experimental by design and evolves as a playground for new ideas in programming.
 
-To install it locally, download the development kit:
+The latest version is at the top of this page. Every release with its notes is on [Github](https://github.com/janvanwassenhove/scrum/releases).
 
-[SCRUM-v2.0.0](https://github.com/janvanwassenhove/scrum/releases/download/v2.0.0/scrum-language-2.0.0-sdk.zip)[Download](https://github.com/janvanwassenhove/scrum/releases/download/v2.0.0/scrum-language-2.0.0-sdk.zip)
+Older versions:
 
 [SCRUM-v1.3.0](/wp-content/uploads/2025/12/SCRUM-v1.3.0.zip)[Download](/wp-content/uploads/2025/12/SCRUM-v1.3.0.zip)
 
@@ -41,7 +41,7 @@ To install it locally, download the development kit:
 [SCRUM v1.1.0](/wp-content/uploads/2023/04/development.zip)[Download](/wp-content/uploads/2023/04/development.zip)
 
   
-Version Details Listing  
+Version history  
 v2.0.0 (Java 25 LTS compatible - intent-aware compilation, CLI support)  
 v1.3.0 (Java 21 LTS compatible - introducing API's)  
 v1.2.0 (Java 21 LTS compatible)  

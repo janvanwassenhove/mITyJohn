@@ -28,9 +28,15 @@ const bodyHasImages = /!\[[^\]]*\]\(|<img\s/.test(app.body ?? '');
 const gallery = bodyHasImages ? [] : shots;
 
 type Asset = { name: string; url: string; size: number; platform?: string };
-type Release = { tag?: string; date?: string; assets?: Asset[] };
+type Release = { tag?: string; date?: string; assets?: Asset[]; installers?: string[] };
 const rel: Release | undefined = repo ? (releases as Record<string, Release>)[repo] : undefined;
 const gh = repo ? `https://github.com/janvanwassenhove/${repo}` : undefined;
+// One-line installers, only when the latest release really carries the scripts.
+const latest = `${gh}/releases/latest/download`;
+const commands = [
+  rel?.installers?.includes('install.ps1') && { os: 'Windows (PowerShell)', line: `irm ${latest}/install.ps1 | iex` },
+  rel?.installers?.includes('install.sh') && { os: 'Linux and macOS', line: `curl -fsSL ${latest}/install.sh | sh` },
+].filter((c) => !!c);
 const fmtSize = (b: number) => (b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.round(b / 1024) + ' KB');
 ---
 
@@ -75,6 +81,17 @@ const fmtSize = (b: number) => (b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' :
           <a href={s.src} class="shot">
             <img src={s.src} alt={s.alt} loading="lazy" decoding="async" width="560" height="315" />
           </a>
+        ))}
+      </div>
+    )}
+    {commands.length > 0 && (
+      <div class="prose">
+        <h2>Install {name} {rel?.tag}</h2>
+        {commands.map((c) => (
+          <>
+            <p>{c.os}</p>
+            <pre><code>{c.line}</code></pre>
+          </>
         ))}
       </div>
     )}
