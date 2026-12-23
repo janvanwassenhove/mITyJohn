@@ -43,6 +43,13 @@ for (const file of htmlFiles) {
     u = decodeURIComponent(u);
     if (MOUNTED_AT_DEPLOY.some((prefix) => u.startsWith(prefix))) continue;
     checked++;
+    // A slash after a file name (/rss.xml/) is a 404 on Pages, even where the local
+    // file system resolves it.
+    if (/\.\w+\/$/.test(u) && existsSync(path.join(DIST, u.slice(0, -1))) && !statSync(path.join(DIST, u.slice(0, -1))).isDirectory()) {
+      missing.set(u, (missing.get(u) || 0) + 1);
+      broken++;
+      continue;
+    }
     const candidates = [
       path.join(DIST, u),
       path.join(DIST, u, 'index.html'),
