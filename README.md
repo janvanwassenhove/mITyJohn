@@ -9,8 +9,9 @@ with the brief, the brief wins. Cutover checklist: [CUTOVER.md](CUTOVER.md).
 
 ## Stack
 
-- [Astro 5](https://astro.build) + Tailwind 4, tokens from [design/tokens.css](design/tokens.css)
+- [Astro 7](https://astro.build) + Tailwind 4, tokens from [design/tokens.css](design/tokens.css)
   (extracted from the Claude Design project — `design/` is reference only, never built)
+- Node 22.23.4 or newer (Astro 7 needs it)
 - Content collections: `blog` (37 posts), `apps` (15), `books`, `pages` — converted from
   the WordPress REST export, frontmatter carries `wpId`/`wpSlug` for traceability
 - Zero client-side JS by default; tiny inline islands for theme toggle, store filter,

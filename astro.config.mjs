@@ -28,11 +28,13 @@ export default defineConfig({
   site: 'https://mityjohn.com',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  // Astro 7 defaults to 'jsx', which drops the space between text and an inline tag
+  // on the next line ("self-appointed<span>IT archeologist"). Keep HTML whitespace.
+  compressHTML: true,
   integrations: [sitemap()],
   redirects: {
-    // /feed/ mirrors /rss.xml (§5.1). Cloudflare 301s this at the edge post-cutover;
-    // this static fallback covers direct-to-origin traffic.
-    '/feed/': '/rss.xml',
+    // /feed/ -> /rss.xml lives in public/feed/index.html: with trailingSlash 'always'
+    // Astro 7 turns that target into /rss.xml/, which does not exist.
     '/apps/': '/#apps', // store lives on the home page (implied IA); detail pages are /apps/{slug}/
   },
   markdown: { rehypePlugins: [rehypeImgAttrs] },
