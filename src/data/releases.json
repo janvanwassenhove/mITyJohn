@@ -179,7 +179,7 @@
   "scrum": {
     "tag": "v2.1.1",
     "date": "2026-12-24T09:02:24Z",
-    "changelog": "## Install\n\nNo Java or administrator rights needed. It also upgrades an existing installation.\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nRather by hand? Download the file for your computer below, extract it, and run `installers/install.bat` or\n`installers/install.sh`. The `portable` files have no Java inside and need Java 25 or newer.\n\n**Mac:** the package with Java inside follows later, because GitHub had no Mac available to build it. Until then the\ninstaller uses the `portable` version, which needs [Java 25 or newer](https://adoptium.net).\n\n\n## What's Changed\n* chore(deps-dev): bump com.coderplus.maven.plugins:copy-rename-maven-plugin from 1.0 to 1.0.1 in the maven group by @dependabot[bot] in https://github.com/janvanwassenhove/scrum/pull/5\n* 2.1.1: no silent failures, clear impediments by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/6\n\n## New Contributors\n* @dependabot[bot] made their first contribution in https://github.com/janvanwassenhove/scrum/pull/5\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.1.0...v2.1.1",
+    "changelog": "## Install\n\nNo Java or administrator rights needed. It also upgrades an existing installation.\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nRather by hand? Download the file for your computer below, extract it, and run `installers/install.bat` or\n`installers/install.sh`. The `portable` files have no Java inside and need Java 25 or newer.\n\n\n## What's Changed\n* chore(deps-dev): bump com.coderplus.maven.plugins:copy-rename-maven-plugin from 1.0 to 1.0.1 in the maven group by @dependabot[bot] in https://github.com/janvanwassenhove/scrum/pull/5\n* 2.1.1: no silent failures, clear impediments by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/6\n\n## New Contributors\n* @dependabot[bot] made their first contribution in https://github.com/janvanwassenhove/scrum/pull/5\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.1.0...v2.1.1\n",
     "installers": [
       "install.ps1",
       "install.sh"
@@ -205,6 +205,13 @@
         "size": 23334637,
         "downloads": 1,
         "platform": "Linux"
+      },
+      {
+        "name": "scrum-macos-arm64.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-macos-arm64.tar.gz",
+        "size": 19363538,
+        "downloads": 0,
+        "platform": "macOS"
       },
       {
         "name": "scrum-portable.tar.gz",
