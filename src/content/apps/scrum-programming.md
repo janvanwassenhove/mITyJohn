@@ -34,6 +34,8 @@ The latest version is at the top of this page. What comes next is on the [roadma
 
 Intents are not tied to one AI vendor: use a model on your own computer, a cloud provider or a coding agent. `scrum --refine` shows the generated code before you run it.
 
+When something is wrong, SCRUM reports an impediment: the file, the line, the code and what to do about it. Write `SYA` and it asks whether you meant `SAY`.
+
 Older versions:
 
 [SCRUM-v1.3.0](/wp-content/uploads/2025/12/SCRUM-v1.3.0.zip)[Download](/wp-content/uploads/2025/12/SCRUM-v1.3.0.zip)
@@ -44,6 +46,7 @@ Older versions:
 
   
 Version history  
+v2.1.1 (Java 25 LTS compatible - clear messages instead of silent mistakes)  
 v2.1.0 (Java 25 LTS compatible - any AI provider, installer without Java)  
 v2.0.0 (Java 25 LTS compatible - intent-aware compilation, CLI support)  
 v1.3.0 (Java 21 LTS compatible - introducing API's)  
