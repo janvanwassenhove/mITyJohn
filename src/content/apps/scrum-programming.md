@@ -101,6 +101,7 @@ Feel free to use the badge on your socials:
 ## Additional References
 
 -   [Scrum esolangs](https://esolangs.org/wiki/Scrum)
+-   [The Two That Went Missing (2.1)](/blog/the-two-that-went-missing/)
 -   [Meet Scrummy: Because Even a Programming Language Needs a Hug](/blog/meet-scrummy-because-even-a-programming-language-needs-a-hug/)
 -   [SCRUM Becomes 2!](/blog/scrum-becomes-2/)
 -   [SCRUM Programming Language — Release v1.3.0](/blog/scrum-programming-language-release-v1-3-0/)
