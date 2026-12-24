@@ -179,7 +179,7 @@
   "scrum": {
     "tag": "v2.2.0",
     "date": "2026-12-24T15:45:26Z",
-    "changelog": "## Install\n\n**Windows:** download and start `scrum-setup-windows-x64.exe`. Windows can warn about an unknown publisher:\nchoose *More info* and *Run anyway*.\n**Linux:** install the `.deb` or `.rpm` for your computer.\n\nOr with one command. No Java or administrator rights needed, and it also upgrades:\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nNothing installed? Extract the `.zip` or `.tar.gz` for your computer and start `bin/scrum`. The `portable` files have no Java inside and need Java 25 or newer.\n\n**Mac:** the package with Java inside follows later. Until then the installer uses the `portable` version, which\nneeds [Java 25 or newer](https://adoptium.net).\n\n\n\n## What's Changed\n* Release without waiting for a Mac by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/7\n* 2.2: stories that belong together, trustworthy intents, installer kit, exact decimals by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/8\n\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.1.1...v2.2.0",
+    "changelog": "## What is new\n\n- **Stories that belong together:** a story sees what it gets, its own names and what its epic shares. All names, stories and epics are checked before the first line runs\n- **Trustworthy intents:** generated code is remembered next to your program, and `scrum --rehearse` tries it safely\n- **`ACCEPTANCE CRITERIA`** with `GIVEN`, `WHEN` and `THEN`, checked by `scrum --test`\n- **A setup wizard**, packages for Linux and macOS, and `scrum --setup` to choose an AI provider\n- **Exact decimals:** `0.1 + 0.2` is `0.3`. Also names with accents and lists over more lines\n\n**Your programs may need a change** when a story used names from outside, or got too few or too many answers.\n`scrum --validate` finds nearly all of these. See [Moving to 2.2](https://github.com/janvanwassenhove/scrum/blob/master/ROADMAP.md#moving-to-22).\n\n## Install\n\n**Windows:** download and start `scrum-setup-windows-x64.exe`. Windows can warn about an unknown publisher:\nchoose *More info* and *Run anyway*.\n**Linux:** install the `.deb` or `.rpm` for your computer.\n\nOr with one command. No Java or administrator rights needed, and it also upgrades:\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nNothing installed? Extract the `.zip` or `.tar.gz` for your computer and start `bin/scrum`. The `portable` files have no Java inside and need Java 25 or newer.\n\n\n\n## What's Changed\n* Release without waiting for a Mac by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/7\n* 2.2: stories that belong together, trustworthy intents, installer kit, exact decimals by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/8\n\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.1.1...v2.2.0\n\n",
     "installers": [
       "install.ps1",
       "install.sh"
@@ -189,69 +189,83 @@
         "name": "scrum-setup-windows-x64.exe",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-setup-windows-x64.exe",
         "size": 20371130,
-        "downloads": 0,
+        "downloads": 2,
         "platform": "Windows"
       },
       {
         "name": "scrum-linux-arm64.deb",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-arm64.deb",
         "size": 20896024,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Linux"
       },
       {
         "name": "scrum-linux-arm64.rpm",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-arm64.rpm",
         "size": 23346293,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Linux"
       },
       {
         "name": "scrum-linux-x64.deb",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-x64.deb",
         "size": 21528522,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Linux"
       },
       {
         "name": "scrum-linux-x64.rpm",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-x64.rpm",
         "size": 21525693,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Linux"
+      },
+      {
+        "name": "scrum-macos-arm64.pkg",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-macos-arm64.pkg",
+        "size": 19435685,
+        "downloads": 0,
+        "platform": "macOS"
       },
       {
         "name": "scrum-windows-x64.zip",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-windows-x64.zip",
         "size": 21110008,
-        "downloads": 0,
+        "downloads": 2,
         "platform": "Windows"
       },
       {
         "name": "scrum-linux-arm64.tar.gz",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-arm64.tar.gz",
         "size": 23387713,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Linux"
       },
       {
         "name": "scrum-linux-x64.tar.gz",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-x64.tar.gz",
         "size": 24282879,
-        "downloads": 0,
+        "downloads": 1,
         "platform": "Linux"
+      },
+      {
+        "name": "scrum-macos-arm64.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-macos-arm64.tar.gz",
+        "size": 19421477,
+        "downloads": 0,
+        "platform": "macOS"
       },
       {
         "name": "scrum-portable.tar.gz",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-portable.tar.gz",
         "size": 1226781,
-        "downloads": 0
+        "downloads": 1
       },
       {
         "name": "scrum-portable.zip",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-portable.zip",
         "size": 1237388,
-        "downloads": 0
+        "downloads": 1
       }
     ]
   },
