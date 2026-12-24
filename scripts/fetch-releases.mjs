@@ -17,7 +17,7 @@ for (const f of readdirSync(new URL('src/content/apps/', ROOT))) {
 
 const PLATFORM = [
   [/\.(exe|msi)$/i, 'Windows'],
-  [/\.dmg$/i, 'macOS'],
+  [/\.(dmg|pkg)$/i, 'macOS'],
   [/\.(AppImage|deb|rpm)$/i, 'Linux'],
   [/\.apk$/i, 'Android'],
   // archives that name their platform, such as scrum-windows-x64.zip
@@ -32,6 +32,8 @@ const platformOf = (name) => PLATFORM.find(([re]) => re.test(name))?.[1];
 // to list first — alphabetically, which means a .deb.
 const PREFERENCE = ['Windows', 'macOS', 'Linux', 'Android'];
 const preferenceOf = (p) => { const i = PREFERENCE.indexOf(p); return i === -1 ? PREFERENCE.length : i; };
+
+const isArchive = (name) => /\.(zip|tar\.gz)$/i.test(name);
 
 const headers = { 'User-Agent': 'mityjohn-site-sync', Accept: 'application/vnd.github+json' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -65,6 +67,7 @@ for (const repo of repos) {
         .filter((a) => !/\.(yml|yaml|blockmap|sig|txt|png|jpe?g|webp|gif)$/i.test(a.name))
         .filter((a) => !/-web\.zip$/i.test(a.name))
         .filter((a) => !/^install\.(ps1|sh)$/.test(a.name))
+        .filter((a) => a.name !== 'package-managers.zip') // for winget and Homebrew, not for people
         .map((a) => ({
           name: a.name,
           url: a.browser_download_url,
@@ -72,11 +75,13 @@ for (const repo of repos) {
           downloads: a.download_count,
           platform: platformOf(a.name),
         }))
-        // installers with a recognised platform first, then what people actually
+        // installers with a recognised platform first, before archives: install scripts download
+        // those, which would push the setup wizard off the headline button. Then what people actually
         // download, and only then the fixed preference above
         .sort(
           (a, b) =>
             (b.platform ? 1 : 0) - (a.platform ? 1 : 0) ||
+            (isArchive(a.name) ? 1 : 0) - (isArchive(b.name) ? 1 : 0) ||
             b.downloads - a.downloads ||
             preferenceOf(a.platform) - preferenceOf(b.platform),
         ),

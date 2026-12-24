@@ -19,8 +19,9 @@
     SCRUM is a programming language I designed and built myself. Not a framework, not a
     DSL bolted onto something else — an actual language with its own interpreter, written in
     Java. You write the ceremonies you already argue about in stand-up, and it runs them.
-    The AI does its work <em>before</em> your program starts: save the code it wrote, and
-    it behaves the same every single run.
+    The AI does its work <em>before</em> your program starts, and SCRUM keeps the code it
+    wrote, so it behaves the same every single run. Your acceptance criteria say when a
+    story is done, and <em>scrum --test</em> checks them.
   </p>
 </div>
 
@@ -41,7 +42,10 @@
 
     <span class="c-kw">END OF STORY</span>
 
-<span class="c-kw">END OF EPIC</span></code></pre>
+<span class="c-kw">END OF EPIC</span>
+
+sample <span class="c-kw">IS NEW</span> SampleStories
+sample::HelloWorld <span class="c-kw">USING</span> []</code></pre>
     <div class="sample-foot">the ceremonies are the syntax</div>
   </div>
 
@@ -63,8 +67,8 @@
 <span class="c-kw">END OF EPIC</span></code></pre>
     <div class="sample-foot">
       When SCRUM encounters an <span class="c-dir">#INTENT</span> block, a language model
-      translates it into SCRUM code before the program runs, and that code is checked by the parser.
-      Save the result with <code>scrum --refine</code> and it runs the same way every time, without AI.
+      translates it into SCRUM code before the program runs, and SCRUM checks that code. It is
+      kept next to the program, so it runs the same way every time, without asking the AI again.
     </div>
   </div>
 </div>

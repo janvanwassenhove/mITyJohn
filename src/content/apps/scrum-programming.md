@@ -32,9 +32,13 @@ SCRUM is experimental by design and evolves as a playground for new ideas in pro
 
 The latest version is at the top of this page. What comes next is on the [roadmap](https://github.com/janvanwassenhove/scrum/blob/master/ROADMAP.md), and every release with its notes is on [Github](https://github.com/janvanwassenhove/scrum/releases).
 
-Intents are not tied to one AI vendor: use a model on your own computer, a cloud provider or a coding agent. `scrum --refine` shows the generated code before you run it.
+Intents are not tied to one AI vendor: use a model on your own computer, a cloud provider or a coding agent. The generated code is kept next to your program, so it stays the same until you change the intent. `scrum --refine` shows it, and `scrum --rehearse` tries it with prepared answers and limits.
 
-When something is wrong, SCRUM reports an impediment: the file, the line, the code and what to do about it. Write `SYA` and it asks whether you meant `SAY`.
+When something is wrong, SCRUM reports an impediment: the file, the line, the code and what to do about it. Write `SYA` and it asks whether you meant `SAY`. Names, stories and epics are checked before the first line runs, and everything that is wrong is reported at once.
+
+**Installing** needs no Java. Windows has a setup wizard, macOS a `.pkg`, and Linux a `.deb` and an `.rpm`. They are not signed yet, so Windows and macOS warn about an unknown publisher; the [installation guide](https://github.com/janvanwassenhove/scrum/blob/master/docs/SDK-INSTALLATION.md) shows what to do. After that, `scrum --setup` helps you choose an AI, or none.
+
+**Coming from 2.1?** A story now only sees what it gets with `USING`, its own names and what its epic shares. `scrum --validate` finds nearly every program that needs a change.
 
 Older versions:
 
@@ -46,6 +50,7 @@ Older versions:
 
   
 Version history  
+v2.2.0 (Java 25 LTS compatible - acceptance criteria, remembered intents, setup wizard, exact decimals)  
 v2.1.1 (Java 25 LTS compatible - clear messages instead of silent mistakes)  
 v2.1.0 (Java 25 LTS compatible - any AI provider, installer without Java)  
 v2.0.0 (Java 25 LTS compatible - programming by intent, CLI support)  
@@ -66,7 +71,22 @@ A glance of the scrum programming language using the 'Hello World' example:
 &#32;
     <span class="c-kw">END OF STORY</span>
 &#32;
-<span class="c-kw">END OF EPIC</span></code></pre><div class="sample-foot">the ceremonies are the syntax</div></div>
+<span class="c-kw">END OF EPIC</span>
+&#32;
+sample <span class="c-kw">IS NEW</span> SampleStories
+sample::HelloWorld <span class="c-kw">USING</span> []</code></pre><div class="sample-foot">the ceremonies are the syntax</div></div>
+
+A story is done when its acceptance criteria say so, and `scrum --test` checks them:
+
+<div class="spl-sample"><div class="sample-head"><span class="dots"><i></i><i></i><i></i></span><span class="file">total.scrum</span></div><pre><code><span class="c-kw">USER STORY</span> <span class="c-str">"Total"</span> <span class="c-kw">USING</span> [ amount, vat ]
+    <span class="c-kw">RETURN ANSWER</span> amount + amount * vat / 100
+<span class="c-kw">END OF STORY</span>
+&#32;
+<span class="c-kw">ACCEPTANCE CRITERIA</span> <span class="c-str">"21% is added"</span>
+    <span class="c-kw">GIVEN</span> amount <span class="c-kw">IS</span> 100
+    <span class="c-kw">WHEN</span> total <span class="c-kw">IS</span> Total <span class="c-kw">USING</span> [ amount, 21 ]
+    <span class="c-kw">THEN</span> total = 121
+<span class="c-kw">END OF CRITERIA</span></code></pre><div class="sample-foot">DONE &nbsp; 21% is added</div></div>
 
 SCRUM also allows expressing intent directly:
 
@@ -74,7 +94,7 @@ SCRUM also allows expressing intent directly:
     <span class="c-dir">#INTENT</span>
     Display a friendly greeting to the user.
     <span class="c-dir">#END INTENT</span>
-<span class="c-kw">END OF STORY</span></code></pre><div class="sample-foot">When SCRUM encounters an <span class="c-dir">#INTENT</span> block, a language model translates it into SCRUM code before the program runs, and that code is checked by the parser. Save the result with <code>scrum --refine</code> and it runs the same way every time, without AI.</div></div>
+<span class="c-kw">END OF STORY</span></code></pre><div class="sample-foot">When SCRUM encounters an <span class="c-dir">#INTENT</span> block, a language model translates it into SCRUM code before the program runs, and SCRUM checks that code. It is kept next to the program, so it runs the same way every time, without asking the AI again.</div></div>
 
 So if you want to become a Master SCRUM programmer, make sure you check it out 😉
 

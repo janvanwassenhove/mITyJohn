@@ -177,53 +177,81 @@
     ]
   },
   "scrum": {
-    "tag": "v2.1.1",
-    "date": "2026-12-24T09:02:24Z",
-    "changelog": "## Install\n\nNo Java or administrator rights needed. It also upgrades an existing installation.\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nRather by hand? Download the file for your computer below, extract it, and run `installers/install.bat` or\n`installers/install.sh`. The `portable` files have no Java inside and need Java 25 or newer.\n\n\n## What's Changed\n* chore(deps-dev): bump com.coderplus.maven.plugins:copy-rename-maven-plugin from 1.0 to 1.0.1 in the maven group by @dependabot[bot] in https://github.com/janvanwassenhove/scrum/pull/5\n* 2.1.1: no silent failures, clear impediments by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/6\n\n## New Contributors\n* @dependabot[bot] made their first contribution in https://github.com/janvanwassenhove/scrum/pull/5\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.1.0...v2.1.1\n",
+    "tag": "v2.2.0",
+    "date": "2026-12-24T15:45:26Z",
+    "changelog": "## Install\n\n**Windows:** download and start `scrum-setup-windows-x64.exe`. Windows can warn about an unknown publisher:\nchoose *More info* and *Run anyway*.\n**Linux:** install the `.deb` or `.rpm` for your computer.\n\nOr with one command. No Java or administrator rights needed, and it also upgrades:\n\n**Windows** (PowerShell)\n```powershell\nirm https://github.com/janvanwassenhove/scrum/releases/latest/download/install.ps1 | iex\n```\n\n**Linux and macOS**\n```sh\ncurl -fsSL https://github.com/janvanwassenhove/scrum/releases/latest/download/install.sh | sh\n```\n\nNothing installed? Extract the `.zip` or `.tar.gz` for your computer and start `bin/scrum`. The `portable` files have no Java inside and need Java 25 or newer.\n\n**Mac:** the package with Java inside follows later. Until then the installer uses the `portable` version, which\nneeds [Java 25 or newer](https://adoptium.net).\n\n\n\n## What's Changed\n* Release without waiting for a Mac by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/7\n* 2.2: stories that belong together, trustworthy intents, installer kit, exact decimals by @janvanwassenhove in https://github.com/janvanwassenhove/scrum/pull/8\n\n\n**Full Changelog**: https://github.com/janvanwassenhove/scrum/compare/v2.1.1...v2.2.0",
     "installers": [
       "install.ps1",
       "install.sh"
     ],
     "assets": [
       {
-        "name": "scrum-windows-x64.zip",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-windows-x64.zip",
-        "size": 21054614,
-        "downloads": 2,
+        "name": "scrum-setup-windows-x64.exe",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-setup-windows-x64.exe",
+        "size": 20371130,
+        "downloads": 0,
         "platform": "Windows"
       },
       {
-        "name": "scrum-linux-x64.tar.gz",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-linux-x64.tar.gz",
-        "size": 24226886,
-        "downloads": 2,
+        "name": "scrum-linux-arm64.deb",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-arm64.deb",
+        "size": 20896024,
+        "downloads": 0,
         "platform": "Linux"
+      },
+      {
+        "name": "scrum-linux-arm64.rpm",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-arm64.rpm",
+        "size": 23346293,
+        "downloads": 0,
+        "platform": "Linux"
+      },
+      {
+        "name": "scrum-linux-x64.deb",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-x64.deb",
+        "size": 21528522,
+        "downloads": 0,
+        "platform": "Linux"
+      },
+      {
+        "name": "scrum-linux-x64.rpm",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-x64.rpm",
+        "size": 21525693,
+        "downloads": 0,
+        "platform": "Linux"
+      },
+      {
+        "name": "scrum-windows-x64.zip",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-windows-x64.zip",
+        "size": 21110008,
+        "downloads": 0,
+        "platform": "Windows"
       },
       {
         "name": "scrum-linux-arm64.tar.gz",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-linux-arm64.tar.gz",
-        "size": 23334637,
-        "downloads": 1,
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-arm64.tar.gz",
+        "size": 23387713,
+        "downloads": 0,
         "platform": "Linux"
       },
       {
-        "name": "scrum-macos-arm64.tar.gz",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-macos-arm64.tar.gz",
-        "size": 19363538,
+        "name": "scrum-linux-x64.tar.gz",
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-linux-x64.tar.gz",
+        "size": 24282879,
         "downloads": 0,
-        "platform": "macOS"
+        "platform": "Linux"
       },
       {
         "name": "scrum-portable.tar.gz",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-portable.tar.gz",
-        "size": 1172655,
-        "downloads": 2
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-portable.tar.gz",
+        "size": 1226781,
+        "downloads": 0
       },
       {
         "name": "scrum-portable.zip",
-        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.1.1/scrum-portable.zip",
-        "size": 1182123,
-        "downloads": 1
+        "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-portable.zip",
+        "size": 1237388,
+        "downloads": 0
       }
     ]
   },
