@@ -1,13 +1,15 @@
 ---
 title: "SCRUM 2.0.0 — Programming by Intent (and a Little Faith)"
 date: 2025-12-29T22:03:32
-updated: 2025-12-29T22:24:39
+updated: 2026-12-24T15:00:00
 tags: ["ai", "generative-ai", "llm", "programming", "scrum", "development"]
 cover: "/wp-content/uploads/2025/12/ChatGPT-Image-29-dec-2025-22_48_04-768x768.webp"
 cardTag: "AI · GenAI"
 wpId: 688
 wpSlug: "scrum-2-0-0-programming-by-intent-and-a-little-faith"
 ---
+
+> **Correction, 24 December 2026.** This post used to say that SCRUM compiles to Java. It does not, and it never did. SCRUM is an interpreter written in Java: it reads your program and executes it directly on the JVM, without producing any Java code. It also promised that no AI is involved in production, which is only true once you save the refined program. The text below has been corrected, and the diagram that illustrated the mistake has been retired. What else went wrong in 2.0 is confessed in [The Two That Went Missing](/blog/the-two-that-went-missing/).
 
 There’s a moment in every side project when it stops being fun and starts becoming serious.  
 For SCRUM, that moment is version **2.0.0**.
@@ -18,8 +20,8 @@ This release marks the point where SCRUM moves from “interesting experiment”
 
 ![](/wp-content/uploads/2025/12/ChatGPT-Image-29-dec-2025-22_48_04-2-768x768.webp)
 
-And yes, this involves **Large Language Models at compile time**.  
-No, this is not a runtime magic trick.  
+And yes, this involves **Large Language Models, before your program runs**.  
+No, they do not make things up while it is running.  
 And yes, this will feel slightly uncomfortable at first. That’s normal.
 
 ---
@@ -84,7 +86,7 @@ Compared to Java:
 -   Still fully deterministic
 
 You write the logic.  
-The compiler executes exactly that logic.  
+The interpreter executes exactly that logic.  
 No guessing involved.
 
 This style remains fully valid in SCRUM 2.0.0., but SCRUM 2.0.0 asks a dangerous question:
@@ -124,39 +126,49 @@ It’s **executable intent**.
 
 At first glance, this feels like cheating. Where are the conditions? The checks? The branching logic? The answer is simple—and slightly uncomfortable: they’re inferred.
 
-But importantly, they’re not inferred at runtime.
+But importantly, they’re inferred before the program starts, not while it runs.
 
 ---
 
 ## What Actually Happens (Without Hand-Waving)
 
-HHere’s the important part, stripped of buzzwords and wishful thinking.
+Here’s the important part, stripped of buzzwords and wishful thinking.
 
 Everything **starts as SCRUM**.
 
-When the compiler encounters a `#INTENT` block, this is what really happens:
+When SCRUM encounters a `#INTENT` block, this is what really happens:
 
-![](/wp-content/uploads/2025/12/image-4-683x1024.webp)
+1.  The intent goes to a language model, which translates it into **SCRUM, not Java**.
+2.  The generated SCRUM replaces the `#INTENT` block and has to get past the parser, just like handwritten SCRUM. No special privileges.
+3.  The interpreter executes the complete program on the JVM.
 
-Once compilation finishes, the AI is gone.
+By the time the first story runs, the AI has done its work.
+
+There is one catch. SCRUM does this again on every run, so the model is asked again every time and may answer differently. Since version 2.1 you can write the result to a file and run that instead:
+
+```
+scrum --refine greeting.scrum > greeting-refined.scrum
+```
 
 ### What This Explicitly Means
 
--   No AI dependency at runtime
--   No network calls in production
+Once you have saved the refined program:
+
+-   No AI dependency when it runs
+-   No calls to a model in production
 -   No “creative interpretation” after deployment
 
-\-> Deterministic Java execution  
+\-> Deterministic execution  
 \-> Predictable JVM behavior  
-\-> Full compatibility with CI/CD, debugging, and observability
+\-> Safe to use in CI/CD, because the same code runs every time
 
-Think of it as **AI-assisted SCRUM authoring**, followed by **classic Java execution**.
+Think of it as **AI-assisted SCRUM authoring**, followed by **ordinary SCRUM execution**.
 
 Or more simply:
 
 > The AI helps _write_ SCRUM.  
-> SCRUM becomes Java.  
-> Java does what Java always does.
+> SCRUM runs the SCRUM.  
+> Java, underneath, does what Java always does.
 
 That separation is not an implementation detail —  
 it’s the entire point.
@@ -169,12 +181,12 @@ Let’s put all three side by side:
 | --- | --- | --- | --- |
 | **Expressiveness** | Low | Medium-High | Very High |
 | **Boilerplate** | High | Medium | Minimal |
-| **Cognitive Load** | High | HiMediumh | Low |
-| **Runtime Predictability** | Very High | Very High | Very High |
-| **Compile-time Trust** | Compiler only | Compiler only | Compiler + Model |
+| **Cognitive Load** | High | Medium | Low |
+| **Runtime Predictability** | Very High | Very High | Very High, once saved |
+| **Who You Trust** | Compiler | Interpreter | Interpreter + Model |
 | **Faith required** | None | None | Just a a little 🙂 |
 
-That last row is honest. Yes, intent requires trust. But it’s **bounded trust**, applied once, under inspection, with the ability to reject or override the result.
+That last row is honest. Yes, intent requires trust. But it’s **bounded trust**: refine once, inspect the result, save it, with the ability to reject or override the result.
 
 Java asks:
 
@@ -188,12 +200,12 @@ SCRUM with `#INTENT` asks:
 
 “Can you explain what you want to happen?”
 
-## Why Compile-Time AI Changes Everything
+## Why AI Before the Run Changes Everything
 
-Many modern tools sprinkle AI _at runtime_.  
+Many modern tools sprinkle AI _into the running program_.  
 SCRUM deliberately does not.
 
-By keeping AI **out of runtime**, SCRUM preserves:
+By keeping AI **out of the running program**, and with the refined code saved, SCRUM preserves:
 
 -   Deterministic execution
 -   Debuggable behavior
@@ -238,7 +250,7 @@ it moves the entire language and SDK to **Java 25 (LTS)**.
 
 This matters more than it sounds.
 
-SCRUM may _look_ playful on the surface, but under the hood it is still very much a **serious compiler and runtime** — and Java 25 provides exactly the kind of stability that makes experimental ideas safe to use.
+SCRUM may _look_ playful on the surface, but under the hood it is still very much a **serious interpreter on a serious runtime** — and Java 25 provides exactly the kind of stability that makes experimental ideas safe to use.
 
 ### Why Java 25?
 
@@ -257,17 +269,17 @@ the runtime underneath is rock solid.
 
 For anyone coming from Java, this should feel reassuring.
 
--   SCRUM programs compile down to well-structured Java execution paths
+-   SCRUM programs are executed directly by an interpreter written in Java
 -   Errors surface with JVM-level precision (wrapped in SCRUM storytelling)
 -   Debugging still happens in a world of stack traces, types, and line numbers
 
-The **intent-driven magic happens before Java ever runs**.
+The **intent-driven magic happens before your program starts**.
 
-Once compiled:
+Once refined and saved:
 
 -   There is no AI involved
--   There is no interpretation layer
--   There is only validated logic running on a modern JVM
+-   There is nothing left to guess
+-   There is only ordinary SCRUM, interpreted on a modern JVM
 
 Think of it this way:
 
@@ -316,18 +328,18 @@ To:
 
 > “Did I clearly explain what I actually want?”
 
-The compiler still enforces structure.  
+The parser still enforces structure.  
 Java 25 still enforces reality.  
-The runtime is still deterministic and boring — exactly as it should be.
+A saved program is still deterministic and boring — exactly as it should be.
 
 The only thing that changed is _when_ intelligence enters the process.
 
-Not at runtime.  
-Not in production.  
+Not while your program runs.  
+Not in production, if you save the result.  
 But early — when design decisions still belong to humans.
 
 Programming by intent isn’t about trusting AI blindly.  
-It’s about trusting **clear thinking**, backed by a compiler that verifies everything before execution.
+It’s about trusting **clear thinking**, backed by a parser that checks the generated code is valid SCRUM before it runs. Whether it is what you meant is still for you to check.
 
 And yes — that does require a little faith.
 
@@ -340,7 +352,7 @@ But it’s the same faith we’ve always had in:
 
 SCRUM 2.0.0 just asks you to express that faith in full sentences.
 
-Now if you’ll excuse me, I need to explain my next feature to a compiler —  
+Now if you’ll excuse me, I need to explain my next feature to an interpreter —  
 clearly, precisely, and with cautious optimism.
 
 ---

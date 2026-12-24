@@ -67,7 +67,7 @@ is a steering committee attached.
 It matters twice as much once a model writes part of your program. When I make a
 typo, I at least have a vague memory of my own intentions. When generated code
 contains one, and the language shrugs and carries on, there is nobody left in the
-building who noticed. The compiler is supposed to be the colleague who did not
+building who noticed. The language is supposed to be the colleague who did not
 get swept up in the enthusiasm.
 
 So 2.1.1 has one rule: **you get the right answer, or you get an impediment.**

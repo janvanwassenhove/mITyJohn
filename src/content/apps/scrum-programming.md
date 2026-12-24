@@ -3,7 +3,7 @@ name: "Scrum Programming Language"
 code: "SPL"
 tag: "lab"
 cat: "lab"
-blurb: "An intentional programming language: you write ceremonies, it compiles to Java."
+blurb: "An intentional programming language: you write ceremonies, and it runs them on the JVM."
 repo: "scrum"
 order: 16
 wpId: 100
@@ -13,7 +13,7 @@ wpSlug: "scrum-programming"
 ## Becoming a Programming Scrum Master
 
 This is the home of the **SCRUM** programming language.  
-It is an attempt to make a new custom programming language which is understandable for business as well as for developers and loosely inspired by the Scrum (software development) framework. SCRUM allows developers to express not only instructions, but also intent, which is compiled into deterministic Java code. SCRUM explores programming by intent — using AI at compile time, not at runtime.
+It is an attempt to make a new custom programming language which is understandable for business as well as for developers and loosely inspired by the Scrum (software development) framework. SCRUM allows developers to express not only instructions, but also intent, which a language model turns into ordinary SCRUM code before the program runs. SCRUM executes that code directly, with an interpreter written in Java.
 
 ## Why
 
@@ -48,7 +48,7 @@ Older versions:
 Version history  
 v2.1.1 (Java 25 LTS compatible - clear messages instead of silent mistakes)  
 v2.1.0 (Java 25 LTS compatible - any AI provider, installer without Java)  
-v2.0.0 (Java 25 LTS compatible - intent-aware compilation, CLI support)  
+v2.0.0 (Java 25 LTS compatible - programming by intent, CLI support)  
 v1.3.0 (Java 21 LTS compatible - introducing API's)  
 v1.2.0 (Java 21 LTS compatible)  
 v1.1.0 (Java 17 LTS compatible)  
@@ -74,7 +74,7 @@ SCRUM also allows expressing intent directly:
     <span class="c-dir">#INTENT</span>
     Display a friendly greeting to the user.
     <span class="c-dir">#END INTENT</span>
-<span class="c-kw">END OF STORY</span></code></pre><div class="sample-foot">When SCRUM encounters an <span class="c-dir">#INTENT</span> block, the compiler interprets it during compilation. AI may assist in translating intent into explicit logic, but the result is plain Java. There is no AI dependency at runtime — execution remains deterministic and JVM-based.</div></div>
+<span class="c-kw">END OF STORY</span></code></pre><div class="sample-foot">When SCRUM encounters an <span class="c-dir">#INTENT</span> block, a language model translates it into SCRUM code before the program runs, and that code is checked by the parser. Save the result with <code>scrum --refine</code> and it runs the same way every time, without AI.</div></div>
 
 So if you want to become a Master SCRUM programmer, make sure you check it out 😉
 

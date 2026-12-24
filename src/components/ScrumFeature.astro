@@ -6,9 +6,9 @@
 <a class="scrum-card" data-reveal href="/apps/scrum-programming/">
   <img class="mascot" src="/mascot/scrummy.png" alt="Scrummy, the SCRUM language mascot" width="150" height="150" loading="lazy" decoding="async" />
   <div class="text">
-    <div class="kicker">programming by intent · compiles to Java</div>
+    <div class="kicker">programming by intent · runs on the JVM</div>
     <div class="title">Scrum Programming Language</div>
-    <div class="sub">A real language where you code entirely in ceremonies — sprint goals, epics, user stories. Yes, really. Sprint zero compiles. Say hello to <strong>Scrummy</strong>, the language&rsquo;s mascot.</div>
+    <div class="sub">A real language where you code entirely in ceremonies — sprint goals, epics, user stories. Yes, really. Sprint zero runs. Say hello to <strong>Scrummy</strong>, the language&rsquo;s mascot.</div>
   </div>
   <span class="cta">Explore →</span>
 </a>
@@ -17,10 +17,10 @@
   <span class="intro-tag">what it is</span>
   <p>
     SCRUM is a programming language I designed and built myself. Not a framework, not a
-    DSL bolted onto something else — an actual language with its own compiler. You write
-    the ceremonies you already argue about in stand-up, and it compiles them to
-    deterministic Java. The AI runs at <em>compile</em> time, not at runtime, so the
-    binary you ship behaves the same every single run.
+    DSL bolted onto something else — an actual language with its own interpreter, written in
+    Java. You write the ceremonies you already argue about in stand-up, and it runs them.
+    The AI does its work <em>before</em> your program starts: save the code it wrote, and
+    it behaves the same every single run.
   </p>
 </div>
 
@@ -62,10 +62,9 @@
 
 <span class="c-kw">END OF EPIC</span></code></pre>
     <div class="sample-foot">
-      When SCRUM encounters an <span class="c-dir">#INTENT</span> block, the compiler interprets it
-      during compilation. AI may assist in translating intent into explicit logic, but the result is
-      plain Java. There is no AI dependency at runtime — execution remains deterministic and
-      JVM-based.
+      When SCRUM encounters an <span class="c-dir">#INTENT</span> block, a language model
+      translates it into SCRUM code before the program runs, and that code is checked by the parser.
+      Save the result with <code>scrum --refine</code> and it runs the same way every time, without AI.
     </div>
   </div>
 </div>
