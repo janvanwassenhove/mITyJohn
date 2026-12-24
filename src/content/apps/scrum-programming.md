@@ -121,6 +121,7 @@ Feel free to use the badge on your socials:
 ## Additional References
 
 -   [Scrum esolangs](https://esolangs.org/wiki/Scrum)
+-   [Done, According to Whom? (2.2)](/blog/done-according-to-whom/)
 -   [The Two That Went Missing (2.1)](/blog/the-two-that-went-missing/)
 -   [Meet Scrummy: Because Even a Programming Language Needs a Hug](/blog/meet-scrummy-because-even-a-programming-language-needs-a-hug/)
 -   [SCRUM Becomes 2!](/blog/scrum-becomes-2/)
