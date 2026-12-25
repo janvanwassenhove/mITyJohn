@@ -38,6 +38,13 @@ When something is wrong, SCRUM reports an impediment: the file, the line, the co
 
 **Installing** needs no Java. Windows has a setup wizard, macOS a `.pkg`, and Linux a `.deb` and an `.rpm`. They are not signed yet, so Windows and macOS warn about an unknown publisher; the [installation guide](https://github.com/janvanwassenhove/scrum/blob/master/docs/SDK-INSTALLATION.md) shows what to do. After that, `scrum --setup` helps you choose an AI, or none.
 
+With [Homebrew](https://brew.sh), on a Mac or Linux:
+
+```sh
+brew tap janvanwassenhove/scrum https://github.com/janvanwassenhove/scrum
+brew install janvanwassenhove/scrum/scrum-language
+```
+
 **Coming from 2.1?** A story now only sees what it gets with `USING`, its own names and what its epic shares. `scrum --validate` finds nearly every program that needs a change.
 
 Older versions:
