@@ -1,6 +1,7 @@
 ---
 title: "Inside HockeyEleven: A Match Is a Function"
 date: 2026-11-04T09:00:00
+updated: 2026-12-26T12:00:00
 tags: ["games", "hockey", "architecture", "development"]
 cover: "/blog/inside-hockeyeleven/cover.webp"
 cardTag: "Games · Architecture"
@@ -17,7 +18,7 @@ game leans on. [Rolled Into Hockey](/blog/rolled-into-hockey/) is why the thing
 exists. This is how it is built, from the tick up to the stands.
 
 <figure class="diagram">
-  <div class="diagram-scroll"><img src="/blog/inside-hockeyeleven/engine-map.svg" alt="Architecture of HockeyEleven. You, the opening reel, Learn to play, online play and the tests all drive one match: a fixed step of one sixtieth of a second, seeded, with bit-identical maths and no pixels. Its state goes read-only to the rig, people, scene and picture. The Academy shares the rig and people with its own renderer and no running match; a workshop of offline tools delivers the numbers." width="1000" height="830" loading="lazy" /></div>
+  <div class="diagram-scroll"><img src="/blog/inside-hockeyeleven/engine-map.svg" alt="Architecture of HockeyEleven. You, the opening reel, Learn to play, online play and the tests all drive one match: a fixed step of one sixtieth of a second, seeded, with bit-identical maths and no pixels. Its state goes read-only to the rig, people, scene and picture. Route 11 shares the rig and people with its own renderer and no running match; a workshop of offline tools delivers the numbers." width="1000" height="830" loading="lazy" /></div>
   <figcaption>The whole game on one page. Five very different things drive the same
   match, and none of them knows about the others.</figcaption>
 </figure>
@@ -71,7 +72,7 @@ from the exact operations. The renderer keeps `Math.*`, because a pixel is allow
 to have an opinion.
 
 The simulation stores no sentences either. Its messages travel as keys, because the
-game speaks six languages and a physics engine should not have to pick one. And it
+game speaks ten languages and a physics engine should not have to pick one. And it
 took a while to find out that with this kind of random generator consecutive seeds
 open alike, so a match started right after another began suspiciously like it.
 Determinism is very good at being consistently wrong.
@@ -114,55 +115,38 @@ would think the hands hold the stick. In a game they don't. If the stick is not
 where the ball says it must be, nothing else on screen matters.
 
 <figure>
-  <video data-loop muted loop playsinline preload="none" width="960" height="710"
-         poster="/blog/inside-hockeyeleven/rig-poster.webp"
-         aria-label="Two players in a one-against-one on a light blue court: the attacker in a striped shirt carries the ball on the stick while the defender in orange waits, knees bent, stick low.">
-    <source src="/blog/inside-hockeyeleven/rig.mp4" type="video/mp4" />
-  </video>
-  <figcaption>The same rig the match uses, up close. A one-on-one from the
-  Academy.</figcaption>
-</figure>
-
-## One clip, one movement
-
-Then came the Academy, which needed movements good enough to teach from. Those are
-not animated by hand. I fitted them myself, from video: one clip of someone doing the
-skill properly goes in, the game's own skeleton is fitted onto it frame by frame, and
-one file of plain numbers comes out. Nothing of the video ships.
-
-<figure class="diagram">
-  <div class="diagram-scroll"><img src="/blog/inside-hockeyeleven/video-to-motion.svg" alt="Turning a clip into a movement: detect 2D keypoints, the stick and the ball; fit the game's skeleton frame by frame under priors; export plain numbers; overlay the engine on the clip through the solved camera; pass a gate of error limits per body part, or go back to the fit; look at it from other angles; only then switch it on." width="1000" height="620" loading="lazy" /></div>
-  <figcaption>A movement goes through a gate before it is allowed to teach
-  anybody anything.</figcaption>
-</figure>
-
-The gate came from being fooled. The first pilot, a forehand, passed every 2D check
-beautifully while the head of the stick floated twenty-two centimetres above the
-ball. Filmed front-on you cannot see depth, and neither can a metric that lives in
-that same picture. Hence the priors, and hence the last step: look at it from the
-angles the camera never had.
-
-The rest of the list reads like a police report. The fit once chose the rounded back
-of the stick as the side to hit with, which every number was fine with, and which I
-caught only because it looked wrong to someone who coaches. A long-lens
-take turned a body ninety degrees in depth. A clip shivered until it got a final
-pass for stillness. And a slow-motion factor has to be measured, because a label on
-a video is merely a rumour about time.
-
-<figure>
   <video data-loop muted loop playsinline preload="none" width="960" height="540"
-         poster="/blog/inside-hockeyeleven/film-poster.webp"
-         aria-label="An Academy film of a push at half speed: a player in a red kit, side view on a blue pitch, bends low and moves the ball forward without a backswing.">
-    <source src="/blog/inside-hockeyeleven/film.mp4" type="video/mp4" />
+         poster="/blog/inside-hockeyeleven/duel-poster.webp"
+         aria-label="Two players in a one-against-one on a light blue indoor court: the attacker in green carries the ball on the stick, the defender in grey goes down low with the stick flat on the floor, and the attacker goes round.">
+    <source src="/blog/inside-hockeyeleven/duel.mp4" type="video/mp4" />
   </video>
-  <figcaption>What comes out the other end: the game's own skeleton, playing plain
-  numbers.</figcaption>
+  <figcaption>The same rig the match uses, up close. A one-on-one from Route 11.</figcaption>
 </figure>
 
-The Academy itself, by the way, runs no match at all. It shares the rig, the people,
+## Good enough to teach from
+
+Then came Route 11, the part of the game where you learn the real thing, and it needed
+movements you can teach from. A match forgives a great deal, because a stroke is over
+in half a second and you are looking at the ball. A skill that plays on a loop, with
+three cameras and a quarter speed, forgives nothing.
+
+Most of those movements are written rather than recorded: a handful of key poses on
+the same rig, a timing, and the stick solved last, as always. Then they are measured.
+The hands belong within a few centimetres of the shaft, the head of the stick on the
+turf, the flat side against the ball, and a planted foot where it was planted.
+
+And then somebody has to look, because I have been fooled. An early forehand passed
+every check beautifully while the head of the stick floated twenty-two centimetres
+above the ball. The check looked at it from the front, and from the front you cannot
+see depth. Another movement chose the rounded back of the stick as the side to hit
+with, which every number was fine with, and which I caught only because it looked
+wrong to someone who coaches. So now every skill is filmed from three sides and gone
+through frame by frame, before it is allowed to teach anybody anything.
+
+Route 11 itself, by the way, runs no match at all. It shares the rig, the people,
 the grounds and the rules data, but it has its own renderer, created when you walk in
-and disposed of when you leave. A skill plays a motion file; a drill or a tactics
-lesson plays a script. The game's most expensive assets turned out to be a very
+and disposed of when you leave. A skill plays a movement; a drill or a game
+situation plays a script. The game's most expensive assets turned out to be a very
 cheap film studio.
 
 ## A person is a recipe
@@ -234,7 +218,7 @@ carries on. It is the same discipline a team needs, except that it works.
 
 The rest is deliberately dull. The whole game is static files on Cloudflare Pages,
 and it installs as an app and plays offline. An account only comes into it for online
-play, the career and the Academy. `npm test` covers the rules, the physics, the
+play, the career, your own club and Route 11. `npm test` covers the rules, the physics, the
 determinism and full matches in every format, and the checks run before anything
 goes live.
 
@@ -253,3 +237,5 @@ metrics.
 The stick has the final word in the rig, it has the heaviest mesh on the pitch, and it
 was the thing floating twenty-two centimetres above the ball. I would like to say that
 I saw that coming. I coach hockey. I should have.
+
+*Updated on 26 December 2026, for Route 11 and the way its movements are made now.*
