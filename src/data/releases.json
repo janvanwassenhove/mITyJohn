@@ -9,7 +9,7 @@
         "name": "LoveFlix-Setup-1.0.0.exe",
         "url": "https://github.com/janvanwassenhove/LoveFlix/releases/download/v1.0.0/LoveFlix-Setup-1.0.0.exe",
         "size": 77399924,
-        "downloads": 86,
+        "downloads": 88,
         "platform": "Windows"
       },
       {
@@ -58,16 +58,16 @@
     ]
   },
   "mITyStudio": {
-    "tag": "v1.1.22",
-    "date": "2026-11-11T20:18:13Z",
-    "changelog": "## mITyStudio v1.1.22\n\nAutomated Windows build of `master` @ 547982f.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/547982ff913f41809c9902e1242cb4ea1020a710/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/547982ff913f41809c9902e1242cb4ea1020a710/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/547982ff913f41809c9902e1242cb4ea1020a710/docs/screenshots/voices.png)\n\n### Changes\nDesktop: self-heal the Python venv when the install location moves\n\nReported: \"backend failed to start\" right after updating. backend.log ended\nwith `No Python at 'C:\\Users\\...\\AppData\\Local\\Programs\\mITyStudio\\resources\\\npython\\python.exe'`.\n\nCause: the installer put this build in C:\\Program Files while the previous one\nlived in %LOCALAPPDATA%\\Programs. A venv stores an ABSOLUTE path to the Python\nit was built from, so %APPDATA%\\mITyStudio\\venv\\pyvenv.cfg still pointed at an\ninterpreter that no longer exists. Nothing about the venv looks wrong — it is\nfully populated and the .mity-core-ok marker says \"set up\" — and bootstrap\ntrusted that marker alone, so it never looked. The launcher then exits with a\nmessage the app could only surface as \"backend exited early\".\n\nbootstrap now verifies the venv before trusting the marker: if pyvenv.cfg's\nbase interpreter is gone but the bundled runtime is the same major.minor, it\nrewrites home/executable/command in place. That matters because rebuilding\nwould re-download several GB (torch, TTS) and take many minutes — repairing\nkeeps the installed packages. A genuine version change still forces a rebuild,\nsince site-packages are only portable within one minor version, and a corrupt\nor unreadable config asks for a rebuild rather than throwing.\n\nAdded ap",
+    "tag": "v1.6.28",
+    "date": "2026-12-27T09:54:05Z",
+    "changelog": "## mITyStudio v1.6.28\n\nAutomated Windows build of `master` @ eb18b35.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/eb18b357265242fbdd670254e5db1022e20b339a/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/eb18b357265242fbdd670254e5db1022e20b339a/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/eb18b357265242fbdd670254e5db1022e20b339a/docs/screenshots/voices.png)\n\n### Changes\nLong songs leave the graphics card enough room\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
     "installers": [],
     "assets": [
       {
-        "name": "mITyStudio-Setup-1.1.22.exe",
-        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.1.22/mITyStudio-Setup-1.1.22.exe",
-        "size": 153068603,
-        "downloads": 61,
+        "name": "mITyStudio-Setup-1.6.28.exe",
+        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.6.28/mITyStudio-Setup-1.6.28.exe",
+        "size": 153114175,
+        "downloads": 3,
         "platform": "Windows"
       }
     ]
@@ -189,7 +189,7 @@
         "name": "scrum-setup-windows-x64.exe",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-setup-windows-x64.exe",
         "size": 20371130,
-        "downloads": 4,
+        "downloads": 5,
         "platform": "Windows"
       },
       {
@@ -231,7 +231,7 @@
         "name": "scrum-windows-x64.zip",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-windows-x64.zip",
         "size": 21110008,
-        "downloads": 3,
+        "downloads": 4,
         "platform": "Windows"
       },
       {
@@ -265,7 +265,7 @@
         "name": "scrum-portable.zip",
         "url": "https://github.com/janvanwassenhove/scrum/releases/download/v2.2.0/scrum-portable.zip",
         "size": 1237388,
-        "downloads": 1
+        "downloads": 2
       }
     ]
   },
