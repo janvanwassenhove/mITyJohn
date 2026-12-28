@@ -58,16 +58,16 @@
     ]
   },
   "mITyStudio": {
-    "tag": "v1.6.28",
-    "date": "2026-12-27T09:54:05Z",
-    "changelog": "## mITyStudio v1.6.28\n\nAutomated Windows build of `master` @ eb18b35.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/eb18b357265242fbdd670254e5db1022e20b339a/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/eb18b357265242fbdd670254e5db1022e20b339a/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/eb18b357265242fbdd670254e5db1022e20b339a/docs/screenshots/voices.png)\n\n### Changes\nLong songs leave the graphics card enough room\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
+    "tag": "v1.8.30",
+    "date": "2026-12-27T13:55:47Z",
+    "changelog": "## mITyStudio v1.8.30\n\nAutomated Windows build of `master` @ 31e4242.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/31e4242231628c5ca092c07709688a9057d29f96/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/31e4242231628c5ca092c07709688a9057d29f96/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/31e4242231628c5ca092c07709688a9057d29f96/docs/screenshots/voices.png)\n\n### Changes\nVersion 1.8: library, voices and settings rebuilt\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
     "installers": [],
     "assets": [
       {
-        "name": "mITyStudio-Setup-1.6.28.exe",
-        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.6.28/mITyStudio-Setup-1.6.28.exe",
-        "size": 153114175,
-        "downloads": 3,
+        "name": "mITyStudio-Setup-1.8.30.exe",
+        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.8.30/mITyStudio-Setup-1.8.30.exe",
+        "size": 153151462,
+        "downloads": 2,
         "platform": "Windows"
       }
     ]
@@ -166,13 +166,13 @@
         "name": "GhostsInTheMachine-1.0.6-mac-arm64.zip",
         "url": "https://github.com/janvanwassenhove/ghostsinthemachine/releases/download/v1.0.6/GhostsInTheMachine-1.0.6-mac-arm64.zip",
         "size": 134372900,
-        "downloads": 1
+        "downloads": 2
       },
       {
         "name": "GhostsInTheMachine-1.0.6-mac-x64.zip",
         "url": "https://github.com/janvanwassenhove/ghostsinthemachine/releases/download/v1.0.6/GhostsInTheMachine-1.0.6-mac-x64.zip",
         "size": 136209278,
-        "downloads": 1
+        "downloads": 2
       }
     ]
   },
@@ -321,13 +321,13 @@
         "name": "AURA-2.0.217-mac-x64.zip",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-x64.zip",
         "size": 102415915,
-        "downloads": 2
+        "downloads": 3
       },
       {
         "name": "AURA-2.0.217-mac-arm64.zip",
         "url": "https://github.com/janvanwassenhove/aura/releases/download/v2.0.217/AURA-2.0.217-mac-arm64.zip",
         "size": 95534680,
-        "downloads": 1
+        "downloads": 2
       }
     ]
   },
