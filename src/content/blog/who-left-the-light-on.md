@@ -16,7 +16,9 @@ where people no longer write or read the code.
 Most organisations, meanwhile, don't deliver anywhere near as much faster as those stories
 suggest. I think that gap says more about where we are than the latest model does. So this
 post looks at what AI has changed in the way we build software, why the speeds are so far
-apart, and which outcomes I consider realistic for the next few years.
+apart, and which outcomes I consider realistic for the next few years. The drawings along the
+way come from [a small game](/apps/ottos-dark-factory/) I made about the same question, and I'll
+come back to that at the end.
 
 ## What it has brought so far
 
@@ -214,10 +216,10 @@ quickly.
 **The late one** is for organisations that wait until everything is certain. Their work is correct and
 well documented, and their clients have gone to somebody who was quicker.
 
-I wanted to see how you slide from one into another, so I turned the metaphor into a small game. In
+How you slide from one into another is what the game from the introduction is about. In
 [Otto's Dark Factory](/apps/ottos-dark-factory/) you run a software company underground and decide which lamps
 stay on, while a very polite AI offers to take over one task after another. Refusing everything ends
-badly, and so does accepting everything. The drawings in this post come from it, and you can
+badly, and so does accepting everything. You can
 [play it in your browser](https://ottosdarkfactory.mityjohn.com/).
 
 ## Where I would start
