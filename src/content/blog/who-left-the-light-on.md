@@ -1,32 +1,26 @@
 ---
 title: "Who Left the Light On?"
 date: 2026-12-28T09:00:00
-tags: ["ai", "agents", "sdlc", "software-delivery", "development", "games"]
-cover: "/blog/who-left-the-light-on/cover.webp"
-cardTag: "AI · Delivery"
+tags: ["ai", "agents", "sdlc", "software-delivery", "architecture", "leadership"]
+cover: "/blog/who-left-the-light-on/cover-factory.webp"
+cardTag: "AI · SDLC"
 ---
 
-For the last few days I've been making a game, or rather having one made, and at some
-point I was told that the opening animation was finished and tested. Two lift doors slide
-open, a logo lights up and behind it you see the factory. I opened it on my phone and
-there was no animation at all.
+_What AI has brought to the software lifecycle, why nobody is moving at the same speed, and where this could end up._
 
-It took some digging to find out why. The phone was so busy loading the game that by the
-time it got round to drawing something, the doors were already open. On a fast computer,
-which is where all the testing had happened, it looked lovely.
+In October 2023 I [wrote here](/blog/code-crafters-and-ai-wizards/) that developers would turn
+into orchestrators of AI-driven processes. Three years later that is a fairly ordinary job
+description. Agents work on a software task for hours without help, and there are companies
+where people no longer write or read the code.
 
-I couldn't really laugh about it either, because by then I had already been stuck on the
-third floor of my own game. The automated player got through it without any trouble, since
-it knew which button to press. I was standing there with a room full of visitors who
-wouldn't go home, wondering what the game wanted from me.
+Most organisations, meanwhile, don't deliver anywhere near as much faster as those stories
+suggest. I think that gap says more about where we are than the latest model does. So this
+post looks at what AI has changed in the way we build software, why the speeds are so far
+apart, and which outcomes I consider realistic for the next few years.
 
-So I've been thinking about which parts of building software I still do myself, and which
-ones I stopped doing somewhere along the way without paying much attention.
+## What it has brought so far
 
-## How I got here
-
-When you put a few years of this next to each other, with the names people give it these
-days, it looks more or less like this:
+The change came in steps, and at every step we handed over a bit more of the work.
 
 <figure class="diagram">
   <div class="diagram-scroll">
@@ -34,59 +28,32 @@ days, it looks more or less like this:
          alt="A lift shaft with six floors, each darker than the one above, with people and small robots at work. Prompting: you hand over the question and keep everything else. Augmented: you hand over the typing and keep every decision. AI-first: you hand over the first draft and keep reading the code. Orchestrator: you hand over the doing and keep the spec and the rules. Dim factory: you hand over reading the code and keep judging the value. Dark factory: you hand over judging the value too, and keep the bill."
          width="800" height="1320" loading="lazy" style="min-width:0" />
   </div>
-  <figcaption>I keep looking at the "you keep" lines. That list gets short rather quickly.</figcaption>
+  <figcaption>Six steps, with what you hand over and what you keep. Most companies are on several of them at the same time.</figcaption>
 </figure>
 
-I can follow the whole thing through this blog, which is a bit confronting. In October
-2023, at the prompting stage, I [wrote here](/blog/code-crafters-and-ai-wizards/) that
-developers were turning into "modern alchemists". What most of us were doing at the time
-was copying answers out of a chat window and hoping the imports were right.
+My own posts follow the same path. In the summer of 2025 I
+[built a music game in two evenings](/blog/from-hitster-to-hipster-building-a-music-game-with-agentic-ai-in-just-2-evenings/),
+with AI doing much of the typing while I took the decisions. A year later I moved this website
+to a new platform by [writing a brief](/blog/write-the-brief-not-the-prompts/) of 870 lines and
+letting an agent carry it out. For my robot assistant I set up
+[a backlog and a loop](/blog/a-backlog-a-loop-and-226-units/), in which the agent picks up a
+piece of work, builds it, tests it and records what it measured.
 
-By the summer of 2025 I was [building a music game in two
-evenings](/blog/from-hitster-to-hipster-building-a-music-game-with-agentic-ai-in-just-2-evenings/),
-with Claude and Copilot doing a good deal of the typing. I was still there for every
-decision, and certainly for the part where Spotify refused to play on a phone. Phones do
-keep coming back in these stories.
+The names of the last two steps come from manufacturing. A dark factory is a plant where
+robots do the work, so nobody needs the lights on. In software it means that a specification
+goes in and a working product comes out, with nobody looking at the code or at the result. In a
+dim factory the machines do the same work, but somebody still judges whether the result is what
+was needed.
 
-This summer I moved this website away from WordPress by [writing a
-brief](/blog/write-the-brief-not-the-prompts/) of 870 lines and letting the AI get on with
-it. A few weeks later, for my robot assistant, there was [a backlog and a
-loop](/blog/a-backlog-a-loop-and-226-units/): the agent picked the next piece of work, built
-it, tested it and wrote down what it had measured, and I mostly got asked for permission.
-That's the orchestrator step, and I'll admit it's a pleasant one. You feel very important.
+I use that light as a metaphor in the rest of this post. A lamp that is on means that a person
+is looking.
 
-The last two get mixed up a lot, so a word about those. A *dark factory* is named after the
-real ones, where robots do the work and nobody needs the lights on. For software it means
-that a specification goes in, working software comes out, and no human looks at it along
-the way or afterwards. In a *dim* factory most of that is the same, except that somebody
-still looks at the result and says whether it's any good. That's roughly where I am with
-the game.
+## More code, and a longer queue
 
-Dan Shapiro made a similar list with
-[five levels](https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory/),
-and he reckoned in January that around 90% of the developers who call themselves AI-native
-were at level two, with the AI as a sort of pair programmer. It's his estimate, so please
-say so if you put it on a slide.
-
-## Does anybody really do the dark one?
-
-A few do. [StrongDM](https://simonwillison.net/2026/Feb/7/software-factory/) has a small
-team that works with two rules: people don't write the code and people don't review it.
-[OpenAI](https://openai.com/index/harness-engineering/) described an internal product of
-about a million lines that nobody typed. Their people are allowed to review, they just
-don't have to, and they found that human attention ran out long before the code did.
-
-In both cases most of the effort seems to go into the checking. StrongDM tests against scenarios the agents never get to see, and they
-built working copies of the services they connect to, so that nothing real can break while
-the agents are trying things. They also recommend spending a thousand dollars a day on
-tokens per engineer, so I'll be staying in the dim one for a while.
-
-## Where it gets stuck
-
-There's a Harvard working paper that compared 655 companies before and after they started
-using coding agents. I know it through Vinci Rufus's
-[overview of software factories](https://www.vincirufus.com/en/posts/state-of-software-factories/),
-and it hasn't been peer reviewed yet, so take it for what it is.
+The best figures I know come from a Harvard working paper by Chen and Stratton, which followed
+655 companies up to August 2026. Vinci Rufus discusses it in his
+[state of software factories](https://www.vincirufus.com/en/posts/state-of-software-factories/)
+of this month. It hasn't been peer reviewed yet.
 
 <figure class="diagram">
   <div class="diagram-scroll">
@@ -94,18 +61,73 @@ and it hasn't been peer reviewed yet, so take it for what it is.
          alt="Bar chart: change one year after bringing in coding agents. Lines of code plus 44.0 percent. Changes proposed plus 35.7 percent. Problems solved plus 13.7 percent, which the source calls borderline. Waiting time until a person approves plus 56.1 percent."
          width="800" height="800" loading="lazy" style="min-width:0" />
   </div>
-  <figcaption>Chen and Stratton, as reported by Vinci Rufus in December 2026. The 13.7% is borderline according to the source. The orange bar is the time between somebody asking for a review and the change going in.</figcaption>
+  <figcaption>Change twelve months after introducing coding agents. The 13.7% is borderline according to the source. The orange bar is the time between asking for a review and merging the change.</figcaption>
 </figure>
 
-They make a lot more code and solve a few more problems, and then it all sits there waiting
-for a colleague who also has other things to do.
+A year after bringing in agents, these companies produce 44% more code and resolve about 14% more
+issues. Getting a change approved takes 56% longer. LinearB sees the same thing from another
+angle: in its [November figures](https://linearb.io/resources/ai-code-review-bottleneck), a pull
+request made by an agent can wait more than five times as long for a reviewer as one made by a
+person.
 
-You could ask people to review more, but I don't believe in that. Anyone who has done ten
-code reviews in a row knows that by the end you're mostly checking whether it looks like
-the other nine. I'd rather have people not read the code at all, and I'm aware of how that
-sounds coming from an architect.
+In June I wrote that [the workflow is the new unit of software
+delivery](/blog/the-workflow-is-the-new-unit-of-software-delivery/), because the bottleneck had
+moved from writing code to validating it. These figures point the same way. We made one station
+on the line a lot faster and left the next one as it was.
 
-## What I'd do instead
+Letting a second AI do the review doesn't solve it either. A
+[preprint from December](https://leaddev.com/technical-direction/ai-code-review-misses-75-of-hidden-vulnerabilities)
+gave sixteen AI review set-ups a series of changes with a vulnerability hidden inside, and on
+average they stopped one in four. According to the same article, 47% of the engineers in a
+LeadDev survey use the same agent to write the code and to review it.
+
+## Four speeds at the same time
+
+When people disagree about how fast this is going, they are often looking at different things.
+I see at least four speeds.
+
+<figure class="diagram">
+  <div class="diagram-scroll">
+    <img src="/blog/who-left-the-light-on/speeds.webp"
+         alt="Four rooms, each with its own speed. The tools: the tasks they can handle double in length every four months or so. The companies: a year after bringing in agents, 44% more code and 14% more problems solved. The rules: a European law from 2024 that applies to high-risk systems from December 2027. The people: years of practice before somebody can judge what is good."
+         width="800" height="1010" loading="lazy" style="min-width:0" />
+  </div>
+  <figcaption>The same three years, seen from four different rooms.</figcaption>
+</figure>
+
+**The tools** are the fastest. METR, which measures how long a task an AI can complete on its own,
+[reported in November](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) that this
+length now doubles about every 3.6 months. In its newest test set, the best public models
+succeed about half the time on tasks that would take a person up to 27 hours. METR adds that its tests may overestimate what the models
+can do in real work, which is worth remembering before you put the number in a business case.
+
+**Companies** need more time, and they differ a lot. Two examples from Rufus's overview: StrongDM has a small team where people neither
+write nor review the code. At Stripe, agents produce over 1,300 pull requests a week, and a person
+still reviews every one of them. In many other places AI is a better autocomplete. You find the same
+spread inside a single company, where one team experiments with agents and the team next door
+maintains a core system from the nineties that nobody dares to touch.
+
+**The rules** take years. The European AI Act dates from 2024, and this summer the obligations for
+most high-risk systems were [moved to December
+2027](https://eur-lex.europa.eu/eli/reg/2026/1744/oj). By then the tools will have gone through
+several generations.
+
+**People** are the slowest, and I don't mean that as a reproach. Judging whether a solution is any
+good takes years of practice, and we're not sure yet where the next generation will get it.
+Stanford's [payroll study](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/),
+updated in August, puts employment of 22 to 25-year-olds in the occupations most exposed to AI 19% below
+where it would have been had it kept up with other jobs. The authors call it an early indicator and
+don't claim that AI is the cause. The Harvard paper finds no effect on the total number of engineers.
+
+Trouble starts where these speeds meet. A company that buys the newest tools without changing how it
+checks the work gets a longer queue. A company that stops hiring juniors will notice it years later,
+when it needs somebody who can tell good from bad.
+
+## How I would organise it
+
+I don't think the answer is to have people read more code. I'd rather have them read none at all, and
+spend their time on the question whether the software does what it was made for. That only works if
+something else does the checking, and does it better than we did.
 
 <figure class="diagram">
   <div class="diagram-scroll">
@@ -113,27 +135,17 @@ sounds coming from an architect.
          alt="Six rooms in a loop. One, wish, a person. Two, spec, a person. Three, build, agents. Four, check, fixed rules. Five, fix, agents: check and fix go round until everything is green. Six, value, a person. From value an arrow goes back up to wish: what it was worth shapes the next wish. The rooms with people are lit, the rooms with tools and agents are dark."
          width="800" height="736" loading="lazy" style="min-width:0" />
   </div>
-  <figcaption>Four and five can go back and forth all night. For six you need to be awake.</figcaption>
+  <figcaption>The dark part of the line can run all night. The lit part needs people who know what the client wanted.</figcaption>
 </figure>
 
-Most of what we look for in a review can be checked by a tool that gives the same answer
-every time. Does it compile, do the tests pass, is there a known security problem in it,
-does it stick to the architecture we agreed on? We've had tools like that for years. We
-just treated them as the thing you run before the real review starts.
+Correctness is a job for deterministic tools: compilers, tests, security scans, contract checks,
+architecture rules. They give the same answer every time, and they don't get tired by the end of the
+afternoon. When one of them rejects something, an agent repairs it and offers it again until it passes.
+People come in at both ends. They decide what is worth making, and they judge whether the result is
+worth having.
 
-When one of them says no, an agent can fix it and try again until it passes. It doesn't get
-tired and it doesn't take it personally. I wouldn't let a second AI decide on its own
-whether the first one did a good job, because then I have two opinions and I still don't
-know.
-
-What's left for us is whether the thing was worth making and whether it works for the
-person who has to use it. The tests said that the third floor of my game could be finished,
-and they were right. I still couldn't finish it.
-
-## Which lights I'd leave on
-
-I don't think you can decide this for a whole company in one go. It depends on what you're
-making, and the only question I'd ask is when a person really has to look.
+How much of that you can leave in the dark depends on the work, so I'd decide it per type of work
+and not for the company as a whole.
 
 <figure class="diagram">
   <div class="diagram-scroll">
@@ -141,37 +153,85 @@ making, and the only question I'd ask is when a person really has to look.
          alt="Three rooms from dark to light, under the question: when does a person look? Dark room: nobody looks, if a test can tell you it is right, for example updating a package. Dim room: someone looks now and then, if a mistake is only annoying, for example the text of an internal report. Lit room: someone looks every time, if a mistake can hurt somebody, for example deciding who gets a loan."
          width="800" height="850" loading="lazy" style="min-width:0" />
   </div>
-  <figcaption>If you only have budget for one lamp, I would put it at the bottom.</figcaption>
+  <figcaption>A question to ask for every type of work, before the first agent starts on it.</figcaption>
 </figure>
 
-This drawing is a good example of the last one, by the way. The first version had a column
-called "hurts a lot", and I sent it back with a big red circle around it because I had no
-idea what it meant. The second had four boxes and I didn't get that one either. Both were
-neatly drawn and nothing overlapped, so any tool would have been happy with them.
+One of the teams in Rufus's overview already works more or less like this. Its people review videos,
+screenshots and other evidence that the software works, and leave the code itself alone.
 
-If you want to try something on Monday, take the last ten comments from a code review at
-your place and see how many a tool could have made. I'd bet on most of them. Turn those into
-a rule and nobody has to type them again, which should also do something for the mood. And
-keep a test somewhere that the agent doesn't know about, because if it writes both the code
-and the exam, it tends to pass.
+## What to expect in the next two years
 
-## And after that?
+Checking will become a product of its own. The rules, tests and scenarios around the agents, which the
+trade now calls a harness, need an owner, a budget and maintenance. For architects this is good news,
+because an architecture rule that a tool enforces has a better life than one in a document.
 
-No idea. The
-[International AI Safety Report](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)
-describes four ways it could go until 2030, from progress coming to a halt to progress
-speeding up, and considers all four plausible. The experts who wrote it don't agree on which
-one it will be, so I don't feel too bad about not knowing either.
+Something will also go wrong in public. Forrester
+[expects](https://www.forrester.com/blogs/predictions-2027-software-development/) that in 2027
+AI-generated code will reach production without enough review or accountability, badly enough to bring
+down a company. I'd make sure to know today who answers for a change that no person has read.
 
-What bothers me a little is how easily it goes. Not reading the code any more is fine by me,
-as long as something else checks it. I just hope we'll notice when we're about to stop looking
-at the result as well.
+The choice between buying and building shifts as well. In a
+[study from October](https://arxiv.org/abs/2610.30307), 32% of the respondents said they had skipped at
+least one software purchase because they could build it with agents. The authors are careful about what that
+is worth in money. Building it yourself also means maintaining it yourself, and that part of the bill
+comes later.
 
-That's also what the game is about. In
-**[Otto's Dark Factory](/apps/ottos-dark-factory/)** you run a software company in a cave,
-your staff want coffee, and a very polite AI god called Otto keeps offering to take
-something off your hands. You can only answer yes or no, and the annoying thing is that yes
-is often the sensible answer. It's free and it
-[runs in your browser](https://ottosdarkfactory.mityjohn.com/). You can get past the third
-floor now, and the intro should work on a phone too. If it doesn't, let me know, because the
-tests won't.
+And the work of a developer moves further towards the two ends of the line. Understanding the client,
+describing what is needed and recognising a good result become the larger part of the job. We'll have to
+train people for that on purpose, since they used to learn it by writing the code we no longer ask them to
+write.
+
+## Where it could end
+
+Nobody knows how fast the tools will keep improving. The AI Futures Project
+[expects](https://blog.aifutures.org/p/q35-timelines-update-looks-like-the) AI that outperforms human AI
+researchers in the course of 2027, unless development is slowed down on purpose. The Forecasting Research Institute
+[concluded two weeks later](https://forecastingresearch.org/research/recursive-self-improvement) that public
+measurements don't clearly show progress accelerating, although internal figures from AI companies suggest it.
+I wouldn't build a plan on either of them. What we can do is look at where we'd end up with the choices we're
+making now.
+
+<figure class="diagram">
+  <div class="diagram-scroll">
+    <img src="/blog/who-left-the-light-on/outcomes.webp"
+         alt="Four possible outcomes. The dim factory: machines do the work, people still decide what it is for. The dark factory: everything runs by itself and nobody can explain it any more. The brake: progress or money slows down, and whoever kept the skills carries on. The late one: everything was checked by hand, all of it correct, and the client has gone elsewhere."
+         width="800" height="1010" loading="lazy" style="min-width:0" />
+  </div>
+  <figcaption>Which one you get depends partly on the pace of the technology and partly on what you handed over along the way.</figcaption>
+</figure>
+
+**The dim factory** is the outcome I'd aim for. The machines do most of the work, the checks are solid, and
+there are still people who can explain what the software is for and why it works the way it does.
+
+**The dark factory** will be the right choice for some work, and it will be cheap and fast. The risk
+is in how you get there. If you arrive because every single step seemed sensible, you may find out
+during an incident that nobody understands the system any more.
+
+**The brake** is the scenario where progress stalls, prices go up or a regulator steps in. Organisations that kept
+their knowledge can carry on at a lower speed. Those that let it go have a problem that money doesn't solve
+quickly.
+
+**The late one** is for organisations that wait until everything is certain. Their work is correct and
+well documented, and their clients have gone to somebody who was quicker.
+
+I wanted to see how you slide from one into another, so I turned the metaphor into a small game. In
+[Otto's Dark Factory](/apps/ottos-dark-factory/) you run a software company underground and decide which lamps
+stay on, while a very polite AI offers to take over one task after another. Refusing everything ends
+badly, and so does accepting everything. The drawings in this post come from it, and you can
+[play it in your browser](https://ottosdarkfactory.mityjohn.com/).
+
+## Where I would start
+
+- **Make a list of what you've already handed over.** For each type of work, write down who or what checks
+  it today. Expect some discussion, because the answers tend to differ per person.
+- **Turn review comments into rules.** Take the last twenty and see which ones a tool could have made.
+  Every rule you add takes work out of the queue for good.
+- **Separate the builder from the examiner.** Keep a set of scenarios the building agent has never seen, and
+  don't let the same agent approve its own work.
+- **Keep people in training.** Give juniors work where they have to judge a result and explain why, with
+  somebody experienced next to them.
+- **Agree on who can switch the light back on.** Decide beforehand who may stop the line, and try it once
+  before you need it.
+
+We will hand over a good deal more in the coming years, and for most of it I'm in favour. I'd just like us to
+decide on each lamp ourselves, while there is still somebody in the room who knows where the switch is.
