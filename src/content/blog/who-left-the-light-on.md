@@ -215,9 +215,13 @@ budget somewhere they can't change them.
 
 ## What to expect in the next two years
 
-Checking will become a product of its own. The rules, tests and scenarios around the agents, part of what the trade calls the
-harness, need an owner, a budget and maintenance. For architects this is good news,
-because an architecture rule that a tool enforces is harder to ignore than one in a document.
+Checking will become a product of its own. The trade calls everything around the model the harness. Birgitta Böckeler
+[describes two kinds of controls](https://martinfowler.com/articles/harness-engineering.html) in it. Guides, such as
+instructions and architecture rules, steer an agent before it starts. Sensors, such as tests and linters, look at the result
+afterwards and tell the agent what is wrong, so that it can correct most mistakes itself before a person has to look. When
+the same mistake keeps coming back, it is up to people to improve the harness. So it needs an owner, a budget and
+maintenance, like any other product. For architects this is good news, because an architecture rule that a tool enforces is
+harder to ignore than one in a document.
 
 The bill becomes part of the design as well. In the benchmark from this summer, the cost of the models
 differed by a factor of more than a hundred and their scores by less than four. I'd keep track of what an
