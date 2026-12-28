@@ -76,8 +76,7 @@ team that works with two rules: people don't write the code and people don't rev
 about a million lines that nobody typed. Their people are allowed to review, they just
 don't have to, and they found that human attention ran out long before the code did.
 
-I expected those stories to be about clever agents. Most of the effort seems to go into the
-checking, though. StrongDM tests against scenarios the agents never get to see, and they
+In both cases most of the effort seems to go into the checking. StrongDM tests against scenarios the agents never get to see, and they
 built working copies of the services they connect to, so that nothing real can break while
 the agents are trying things. They also recommend spending a thousand dollars a day on
 tokens per engineer, so I'll be staying in the dim one for a while.
@@ -164,9 +163,9 @@ describes four ways it could go until 2030, from progress coming to a halt to pr
 speeding up, and considers all four plausible. The experts who wrote it don't agree on which
 one it will be, so I don't feel too bad about not knowing either.
 
-What bothers me a little is how easily it goes. I can't tell you which day I stopped reading
-the code. It had gone well a few times and I was busy. I'm fine with that one, but I do hope
-I'll notice when I'm about to stop looking at the result as well.
+What bothers me a little is how easily it goes. Not reading the code any more is fine by me,
+as long as something else checks it. I just hope we'll notice when we're about to stop looking
+at the result as well.
 
 That's also what the game is about. In
 **[Otto's Dark Factory](/apps/ottos-dark-factory/)** you run a software company in a cave,
@@ -176,9 +175,3 @@ is often the sensible answer. It's free and it
 [runs in your browser](https://ottosdarkfactory.mityjohn.com/). You can get past the third
 floor now, and the intro should work on a phone too. If it doesn't, let me know, because the
 tests won't.
-
----
-
-*Completely Serious Disclaimer: an AI drafted this post. I sent the first version back
-because it sounded like one. It then went and read my old posts to find out how I talk,
-which I'm still not sure how to feel about.*
