@@ -97,6 +97,14 @@ const CAPTURED = {
     { file: 'tankrush-3.webp', alt: 'The Coral Triangle reef tank selected in the picker: a curved-front aquarium glowing blue, with coral arches inside' },
     { file: 'tankrush-4.webp', alt: 'A race in the reef aquarium: a yellow mini submarine with a propeller heading for a striped checkpoint gate in deep blue water' },
   ],
+  // Otto's Dark Factory's repo is private too; captured from the game with the
+  // interface in English.
+  'ottos-dark-factory': [
+    { file: 'ottos-dark-factory-1.webp', alt: "A lit underground factory: programmers at wooden desks in front of a bookcase, a doctor, and a dashboard on the right saying how far the order for Vermicelli's Circus is" },
+    { file: 'ottos-dark-factory-2.webp', alt: "Otto asks a question in a dark red panel over the factory: There are two of something. Shall I take one away? Below it two buttons, yes and no" },
+    { file: 'ottos-dark-factory-3.webp', alt: "The heart of a larger factory seen from above, with a doctor, small white agents, a prompt temple and rooms labelled Schoolroom, Test Cellar, Coffee Corner and Skill Forge" },
+    { file: 'ottos-dark-factory-4.webp', alt: "The lift screen: a modern office street above ground, and below it a shaft with numbered floors, starting with One cave, one client" },
+  ],
   // HockeyEleven's repo is private, so the raw fetch above cannot reach its
   // screenshots — and the ones in it are in Dutch. Captured from the live build
   // with the interface set to English instead (Route 11 from a local build).

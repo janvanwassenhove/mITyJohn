@@ -7,7 +7,6 @@ blurb: "Dig out a software company underground, hire people who want coffee, and
 demoUrl: "https://ottosdarkfactory.mityjohn.com/"
 order: 1
 isNew: true
-draft: true
 ---
 
 **A management game about handing over control, one reasonable yes at a time.** You start with a cave, a lift and a client. You end up with a factory that runs in the dark. Somewhere in between you stopped looking, and the game would like to show you where.

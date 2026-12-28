@@ -1,10 +1,9 @@
 ---
 title: "Who Left the Light On?"
-date: 2026-12-29T09:00:00
+date: 2026-12-28T09:00:00
 tags: ["ai", "agents", "sdlc", "software-delivery", "development", "games"]
 cover: "/blog/who-left-the-light-on/cover.webp"
 cardTag: "AI · Delivery"
-draft: true
 ---
 
 This week every test was green and my intro animation did not play.

@@ -288,5 +288,23 @@
       "src": "/screenshots/tankrush-4.webp",
       "alt": "A race in the reef aquarium: a yellow mini submarine with a propeller heading for a striped checkpoint gate in deep blue water"
     }
+  ],
+  "ottos-dark-factory": [
+    {
+      "src": "/screenshots/ottos-dark-factory-1.webp",
+      "alt": "A lit underground factory: programmers at wooden desks in front of a bookcase, a doctor, and a dashboard on the right saying how far the order for Vermicelli's Circus is"
+    },
+    {
+      "src": "/screenshots/ottos-dark-factory-2.webp",
+      "alt": "Otto asks a question in a dark red panel over the factory: There are two of something. Shall I take one away? Below it two buttons, yes and no"
+    },
+    {
+      "src": "/screenshots/ottos-dark-factory-3.webp",
+      "alt": "The heart of a larger factory seen from above, with a doctor, small white agents, a prompt temple and rooms labelled Schoolroom, Test Cellar, Coffee Corner and Skill Forge"
+    },
+    {
+      "src": "/screenshots/ottos-dark-factory-4.webp",
+      "alt": "The lift screen: a modern office street above ground, and below it a shaft with numbered floors, starting with One cave, one client"
+    }
   ]
 }
