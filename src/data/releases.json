@@ -58,16 +58,16 @@
     ]
   },
   "mITyStudio": {
-    "tag": "v1.8.30",
-    "date": "2026-12-27T13:55:47Z",
-    "changelog": "## mITyStudio v1.8.30\n\nAutomated Windows build of `master` @ 31e4242.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/31e4242231628c5ca092c07709688a9057d29f96/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/31e4242231628c5ca092c07709688a9057d29f96/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/31e4242231628c5ca092c07709688a9057d29f96/docs/screenshots/voices.png)\n\n### Changes\nVersion 1.8: library, voices and settings rebuilt\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
+    "tag": "v1.10.33",
+    "date": "2026-12-30T09:52:14Z",
+    "changelog": "## mITyStudio v1.10.33\n\nAutomated Windows build of `master` @ e667754.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/e6677546fb3a86d3ae186c71402e49cdd1c6acd2/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/e6677546fb3a86d3ae186c71402e49cdd1c6acd2/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/e6677546fb3a86d3ae186c71402e49cdd1c6acd2/docs/screenshots/voices.png)\n\n### Changes\nFind Claude Code inside VS Code when giving an app access\n\nEvery copy of Claude Code reads the same settings, so the one in the\nextension of VS Code (or a relative) can add the studio itself. The\ninstall steps now say that the Claude app does not need them.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
     "installers": [],
     "assets": [
       {
-        "name": "mITyStudio-Setup-1.8.30.exe",
-        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.8.30/mITyStudio-Setup-1.8.30.exe",
-        "size": 153151462,
-        "downloads": 4,
+        "name": "mITyStudio-Setup-1.10.33.exe",
+        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.10.33/mITyStudio-Setup-1.10.33.exe",
+        "size": 153182933,
+        "downloads": 3,
         "platform": "Windows"
       }
     ]
