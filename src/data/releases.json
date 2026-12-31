@@ -58,16 +58,16 @@
     ]
   },
   "mITyStudio": {
-    "tag": "v1.10.33",
-    "date": "2026-12-30T09:52:14Z",
-    "changelog": "## mITyStudio v1.10.33\n\nAutomated Windows build of `master` @ e667754.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/e6677546fb3a86d3ae186c71402e49cdd1c6acd2/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/e6677546fb3a86d3ae186c71402e49cdd1c6acd2/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/e6677546fb3a86d3ae186c71402e49cdd1c6acd2/docs/screenshots/voices.png)\n\n### Changes\nFind Claude Code inside VS Code when giving an app access\n\nEvery copy of Claude Code reads the same settings, so the one in the\nextension of VS Code (or a relative) can add the studio itself. The\ninstall steps now say that the Claude app does not need them.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
+    "tag": "v1.10.34",
+    "date": "2026-12-30T20:19:04Z",
+    "changelog": "## mITyStudio v1.10.34\n\nAutomated Windows build of `master` @ ac34103.\n\n**Installing over a previous version updates in place** — your\nworkspace (projects, soundfonts, samples, voices) lives outside the\ninstall directory and is preserved.\n\n![Studio](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/ac341038a66985764def30f550c96e1eb9486aa2/docs/screenshots/studio.png)\n![First-start guide](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/ac341038a66985764def30f550c96e1eb9486aa2/docs/screenshots/onboarding.png)\n![Voices](https://raw.githubusercontent.com/janvanwassenhove/mITyStudio/ac341038a66985764def30f550c96e1eb9486aa2/docs/screenshots/voices.png)\n\n### Changes\nPunk, rock and metal are sung with force\n\nLoud styles are sung high in the voice, at one octave for the whole song,\nwith a melody that puts the chorus above the verse, varies its lines and\nholds the last notes. The voice step blurred words and took the force out,\nso quick and loud phrases now keep the take itself and only get the colour\nof the chosen voice. Punk has its own vocal sound.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
     "installers": [],
     "assets": [
       {
-        "name": "mITyStudio-Setup-1.10.33.exe",
-        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.10.33/mITyStudio-Setup-1.10.33.exe",
-        "size": 153182933,
-        "downloads": 3,
+        "name": "mITyStudio-Setup-1.10.34.exe",
+        "url": "https://github.com/janvanwassenhove/mITyStudio/releases/download/v1.10.34/mITyStudio-Setup-1.10.34.exe",
+        "size": 153187897,
+        "downloads": 2,
         "platform": "Windows"
       }
     ]
@@ -80,58 +80,58 @@
     "assets": []
   },
   "PiBeat": {
-    "tag": "v0.3.1",
-    "date": "2026-08-09T07:16:28Z",
+    "tag": "v0.4.1",
+    "date": "2026-12-30T20:59:19Z",
     "changelog": "## 🎵 PiBeat\n\nDesktop music live-coding — write Sonic Pi code and hear it instantly.\n\n### Screenshots\n\n| Editor & Waveform | Agent Chat |\n|:-:|:-:|\n| ![Editor](https://raw.githubusercontent.com/janvanwassenhove/PiBeat/main/screenshots/editor.png) | ![Agent Chat](https://raw.githubusercontent.com/janvanwassenhove/PiBeat/main/screenshots/agent-chat.png) |\n\n| Timeline View | Band Visualizer |\n|:-:|:-:|\n| ![Timeline](https://raw.githubusercontent.com/janvanwassenhove/PiBeat/main/screenshots/timeline.png) | ![Band Visualizer](https://raw.githubusercontent.com/janvanwassenhove/PiBeat/main/screenshots/band-visualizer.png) |\n\n### 📥 Downloads\n\n| Platform | File | Notes |\n|----------|------|-------|\n| 🪟 Windows | `.msi` / `.exe` | Windows 10+ |\n| 🍎 macOS | `.dmg` (Universal) | Intel + Apple Silicon |\n| 🐧 Linux | `.deb` / `.AppImage` | Ubuntu 22.04+ |\n\n### ✨ Highlights\n- Sonic Pi-compatible live coding editor with Monaco\n- Real-time waveform visualization (wave, bars, lissajous)\n- 42 synth types, 13 effects, built-in sample library\n- AI assistant (OpenAI / Anthropic / Gemini) for code generation\n- Detachable panels, timeline view, band visualizer\n- SuperCollider integration for professional sound quality\n\n### 🚀 First-time Setup\n1. Download and install for your platform\n2. Open the editor and start writing Sonic Pi code\n3. *(Optional)* Open Settings in Agent Chat to configure an AI provider",
     "installers": [],
     "assets": [
       {
-        "name": "pibeat-0.3.1-1.x86_64.rpm",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat-0.3.1-1.x86_64.rpm",
-        "size": 7104674,
-        "downloads": 21,
-        "platform": "Linux"
+        "name": "pibeat_0.4.1_x64-setup.exe",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat_0.4.1_x64-setup.exe",
+        "size": 6543285,
+        "downloads": 2,
+        "platform": "Windows"
       },
       {
-        "name": "pibeat_0.3.1_amd64.AppImage",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_amd64.AppImage",
-        "size": 84371960,
-        "downloads": 21,
-        "platform": "Linux"
+        "name": "pibeat_0.4.1_x64_en-US.msi",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat_0.4.1_x64_en-US.msi",
+        "size": 8798208,
+        "downloads": 1,
+        "platform": "Windows"
       },
       {
-        "name": "pibeat_0.3.1_amd64.deb",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_amd64.deb",
-        "size": 7104614,
-        "downloads": 20,
-        "platform": "Linux"
-      },
-      {
-        "name": "pibeat_0.3.1_universal.dmg",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_universal.dmg",
-        "size": 11551883,
-        "downloads": 18,
+        "name": "pibeat_0.4.1_universal.dmg",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat_0.4.1_universal.dmg",
+        "size": 18472954,
+        "downloads": 1,
         "platform": "macOS"
       },
       {
-        "name": "pibeat_0.3.1_x64_en-US.msi",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_x64_en-US.msi",
-        "size": 5890048,
-        "downloads": 17,
-        "platform": "Windows"
+        "name": "pibeat-0.4.1-1.x86_64.rpm",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat-0.4.1-1.x86_64.rpm",
+        "size": 10855279,
+        "downloads": 1,
+        "platform": "Linux"
       },
       {
-        "name": "pibeat_0.3.1_x64-setup.exe",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_0.3.1_x64-setup.exe",
-        "size": 4402036,
-        "downloads": 5,
-        "platform": "Windows"
+        "name": "pibeat_0.4.1_amd64.AppImage",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat_0.4.1_amd64.AppImage",
+        "size": 88250872,
+        "downloads": 1,
+        "platform": "Linux"
+      },
+      {
+        "name": "pibeat_0.4.1_amd64.deb",
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat_0.4.1_amd64.deb",
+        "size": 10855296,
+        "downloads": 1,
+        "platform": "Linux"
       },
       {
         "name": "pibeat_universal.app.tar.gz",
-        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.3.1/pibeat_universal.app.tar.gz",
-        "size": 11465744,
-        "downloads": 4
+        "url": "https://github.com/janvanwassenhove/PiBeat/releases/download/v0.4.1/pibeat_universal.app.tar.gz",
+        "size": 18408141,
+        "downloads": 2
       }
     ]
   },
